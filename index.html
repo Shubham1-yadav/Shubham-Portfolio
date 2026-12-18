@@ -1,0 +1,2126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add('is-loading');setTimeout(function(){document.documentElement.classList.remove('is-loading');},15000);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Shubham Yadav | CSE (AI &amp; ML) Student and Developer</title>
+<meta name="description" content="Shubham Yadav is a first-year CSE (AI &amp; ML) student and developer. Live projects: Sky QR, Sky NFC, Shiv Electricals and the Multi Download Android app.">
+<meta property="og:title" content="Shubham Yadav | CSE (AI &amp; ML) Student and Developer">
+<meta property="og:description" content="Web tools, an Android app and machine learning, built one project at a time.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='%235fd4a8'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#000000;
+    --bg-alt:#0a0a0a;
+    --fg:#f7f6f2;
+    --fg-dim:#8a8a86;
+    --fg-faint:#4a4a48;
+    --line:#232321;
+    --signal:#5fd4a8;
+    --signal-dim:#5fd4a826;
+    --max:1320px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--fg);
+    font-family:'Inter',sans-serif;
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{font-family:'Manrope',sans-serif;letter-spacing:-0.02em;}
+  a{color:inherit;text-decoration:none;}
+  ::selection{background:var(--signal);color:#000;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important;transition-duration:0.01ms !important;scroll-behavior:auto !important;}
+  }
+
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 40px;}
+  @media (max-width:768px){.wrap{padding:0 24px;}}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    padding:28px 0;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,0));
+    transition:padding .4s ease, background .4s ease;
+  }
+  header.nav.scrolled{padding:16px 0;background:rgba(0,0,0,0.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;}
+  .nav-logo{font-family:'Manrope',sans-serif;font-weight:700;font-size:14px;letter-spacing:0.06em;}
+  .nav-links{display:flex;gap:40px;list-style:none;}
+  .nav-links a{font-size:13px;font-weight:400;color:var(--fg-dim);position:relative;padding-bottom:4px;}
+  .nav-links a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--fg);transition:width .35s cubic-bezier(.4,0,.2,1);}
+  .nav-links a:hover{color:var(--fg);}
+  .nav-links a:hover::after{width:100%;}
+  .nav-toggle{display:none;background:none;border:none;color:var(--fg);font-size:13px;letter-spacing:.06em;cursor:pointer;}
+  .mobile-menu{
+    position:fixed;inset:0;background:#000;z-index:99;
+    display:flex;flex-direction:column;justify-content:center;gap:28px;padding:0 24px;
+    transform:translateY(-100%);transition:transform .5s cubic-bezier(.65,0,.35,1);
+  }
+  .mobile-menu.open{transform:translateY(0);}
+  .mobile-menu a{font-family:'Manrope',sans-serif;font-size:32px;font-weight:500;}
+  @media (max-width:768px){
+    .nav-links{display:none;}
+    .nav-toggle{display:block;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    min-height:100vh;
+    display:flex;flex-direction:column;justify-content:center;
+    padding-top:120px;padding-bottom:60px;
+    position:relative;
+  }
+  .hero-label{
+    font-size:12px;letter-spacing:0.14em;color:var(--fg-dim);
+    display:flex;align-items:center;gap:10px;margin-bottom:32px;
+  }
+  .hero-label::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--signal);flex-shrink:0;}
+  .hero h1{
+    font-size:clamp(38px, 6.4vw, 96px);
+    font-weight:600;
+    line-height:1.04;
+    max-width:1150px;
+    letter-spacing:-0.03em;
+  }
+  .hero-word{display:inline-block;overflow:hidden;vertical-align:top;}
+  .hero-word span{display:inline-block;transform:translateY(110%);animation:riseUp .9s cubic-bezier(.16,1,.3,1) forwards;}
+  @keyframes riseUp{to{transform:translateY(0);}}
+  .hero-sub{
+    max-width:520px;margin-top:36px;font-size:17px;line-height:1.7;color:var(--fg-dim);font-weight:300;
+    opacity:0;animation:fadeUp .9s ease forwards;animation-delay:.7s;
+  }
+  @keyframes fadeUp{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);}}
+  .hero-cta{
+    display:flex;gap:16px;margin-top:48px;flex-wrap:wrap;
+    opacity:0;animation:fadeUp .9s ease forwards;animation-delay:.9s;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:15px 28px;font-size:13px;letter-spacing:.03em;font-weight:500;
+    border-radius:2px;cursor:pointer;transition:transform .35s cubic-bezier(.4,0,.2,1), background .3s;
+  }
+  .btn-primary{background:var(--fg);color:#000;}
+  .btn-primary:hover{background:var(--signal);color:#fff;}
+  .btn-ghost{border:1px solid var(--line);color:var(--fg);}
+  .btn-ghost:hover{border-color:var(--fg);}
+
+  .scroll-hint{
+    position:absolute;bottom:44px;left:40px;font-size:11px;letter-spacing:.14em;color:var(--fg-faint);
+    display:flex;align-items:center;gap:8px;
+  }
+  .scroll-hint .line{width:1px;height:32px;background:var(--fg-faint);animation:scrollLine 2s ease-in-out infinite;}
+  @keyframes scrollLine{0%,100%{transform:scaleY(1);opacity:.3;}50%{transform:scaleY(0.4);opacity:1;}}
+  @media (max-width:768px){.scroll-hint{left:24px;}}
+
+  /* ---------- SECTION SCAFFOLD ---------- */
+  section{position:relative;padding:150px 0;border-top:1px solid var(--line);}
+  @media (max-width:768px){section{padding:100px 0;}}
+  .sec-head{display:flex;gap:24px;align-items:flex-start;margin-bottom:80px;}
+  .sec-num{font-family:'Manrope',sans-serif;font-weight:300;font-size:15px;color:var(--fg-faint);padding-top:14px;letter-spacing:.05em;}
+  .sec-title{font-size:clamp(30px,4.4vw,58px);font-weight:600;line-height:1.08;max-width:800px;}
+  .sec-intro{max-width:600px;font-size:16px;line-height:1.75;color:var(--fg-dim);margin-top:24px;margin-left:63px;}
+  @media (max-width:768px){.sec-intro{margin-left:0;}}
+
+  .reveal{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ---------- 01 WHAT I BUILD ---------- */
+  .build-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);}
+  .build-item{
+    padding:48px 8px;border-right:1px solid var(--line);
+    transition:padding .5s cubic-bezier(.4,0,.2,1);cursor:default;
+  }
+  .build-item:last-child{border-right:none;}
+  .build-item:hover{padding-top:34px;}
+  .build-item .tag{font-size:11px;letter-spacing:.12em;color:var(--fg-faint);margin-bottom:18px;}
+  .build-item h3{font-size:22px;font-weight:600;margin-bottom:16px;}
+  .build-item p{font-size:14.5px;line-height:1.7;color:var(--fg-dim);font-weight:300;max-width:280px;}
+  @media (max-width:860px){
+    .build-grid{grid-template-columns:1fr;}
+    .build-item{border-right:none;border-bottom:1px solid var(--line);}
+  }
+
+  /* ---------- 02 PROJECTS ---------- */
+  .project{
+    display:grid;grid-template-columns:100px 1fr 320px;gap:32px;
+    padding:56px 0;border-bottom:1px solid var(--line);
+    transition:background .4s ease;
+  }
+  .project:first-child{border-top:1px solid var(--line);}
+  .project:hover{background:var(--bg-alt);}
+  .project:hover .proj-title{transform:translateX(10px);color:var(--signal);}
+  .project:hover .proj-plate{transform:scale(1.02);}
+  .proj-index{font-size:14px;color:var(--fg-faint);padding-top:8px;}
+  .proj-title{font-size:clamp(24px,3vw,36px);font-weight:600;transition:transform .5s cubic-bezier(.4,0,.2,1), color .4s;margin-bottom:14px;}
+  .proj-desc{font-size:15px;color:var(--fg-dim);line-height:1.7;max-width:480px;margin-bottom:22px;font-weight:300;}
+  .proj-tech{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;}
+  .proj-tech span{font-size:11px;letter-spacing:.03em;color:var(--fg-dim);border:1px solid var(--line);padding:6px 12px;border-radius:2px;}
+  .proj-links{display:flex;gap:22px;font-size:13px;}
+  .proj-links a{color:var(--fg);border-bottom:1px solid var(--fg-faint);padding-bottom:2px;transition:border-color .3s,color .3s;}
+  .proj-links a:hover{border-color:var(--signal);color:var(--signal);}
+  .proj-plate{
+    aspect-ratio:4/3;border-radius:4px;
+    background:linear-gradient(160deg, #101012, #000 60%);
+    border:1px solid var(--line);
+    position:relative;overflow:hidden;
+    transition:transform .6s cubic-bezier(.4,0,.2,1);
+  }
+  .proj-plate::before{
+    content:'';position:absolute;inset:0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:28px 28px;
+    opacity:.5;
+  }
+  .proj-plate .mark{position:absolute;bottom:18px;left:18px;font-size:44px;font-weight:700;font-family:'Manrope',sans-serif;color:var(--fg-faint);opacity:.5;}
+  .proj-plate .glow{position:absolute;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle, var(--signal-dim), transparent 70%);top:-40px;right:-40px;}
+  @media (max-width:900px){
+    .project{grid-template-columns:1fr;}
+    .proj-plate{order:-1;margin-bottom:8px;}
+  }
+
+  /* ---------- 03 EXPERTISE ---------- */
+  .exp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:48px;}
+  .exp-col h3{font-size:13px;letter-spacing:.08em;color:var(--fg-faint);margin-bottom:24px;font-weight:500;}
+  .exp-col ul{list-style:none;}
+  .exp-col li{
+    font-size:16px;padding:11px 0;border-bottom:1px solid var(--line);
+    color:var(--fg-dim);cursor:default;
+    transition:color .3s, padding-left .3s;
+  }
+  .exp-col li:hover{color:var(--fg);padding-left:8px;}
+  @media (max-width:860px){.exp-grid{grid-template-columns:repeat(2,1fr);row-gap:56px;}}
+  @media (max-width:520px){.exp-grid{grid-template-columns:1fr;}}
+
+  /* ---------- 04 PHILOSOPHY ---------- */
+  .phil-quote{
+    font-size:clamp(22px,3vw,32px);line-height:1.5;font-weight:500;max-width:900px;
+    font-family:'Manrope',sans-serif;letter-spacing:-0.01em;color:#e9e8e4;
+  }
+  .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:90px;}
+  .principle{border-top:1px solid var(--line);padding-top:24px;}
+  .principle .pnum{font-size:12px;color:var(--fg-faint);margin-bottom:14px;letter-spacing:.1em;}
+  .principle h4{font-size:19px;font-weight:600;margin-bottom:12px;}
+  .principle p{font-size:14.5px;color:var(--fg-dim);line-height:1.7;font-weight:300;}
+  @media (max-width:768px){.principles{grid-template-columns:1fr;gap:32px;}}
+
+  /* ---------- 05 ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1.3fr 0.7fr;gap:80px;}
+  .about-grid p{font-size:17px;line-height:1.85;color:var(--fg-dim);font-weight:300;margin-bottom:22px;max-width:560px;}
+  .about-grid p strong{color:var(--fg);font-weight:500;}
+  .exploring h3{font-size:13px;letter-spacing:.08em;color:var(--fg-faint);margin-bottom:22px;font-weight:500;}
+  .exploring ul{list-style:none;}
+  .exploring li{font-size:15px;color:var(--fg-dim);padding:10px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;}
+  .exploring li::before{content:'';width:5px;height:5px;background:var(--signal);border-radius:50%;flex-shrink:0;}
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:56px;}}
+
+  /* ---------- 06 JOURNEY ---------- */
+  .journey{max-width:640px;}
+  .stage{
+    display:grid;grid-template-columns:140px 1fr;gap:24px;
+    padding:32px 0;border-left:1px solid var(--line);position:relative;padding-left:32px;margin-left:6px;
+  }
+  .stage::before{
+    content:'';position:absolute;left:-5px;top:38px;width:9px;height:9px;border-radius:50%;
+    background:var(--bg);border:1px solid var(--fg-faint);transition:background .4s, border-color .4s;
+  }
+  .stage.in::before{background:var(--signal);border-color:var(--signal);}
+  .stage-label{font-size:11px;letter-spacing:.1em;color:var(--fg-faint);padding-top:2px;}
+  .stage-body h4{font-size:19px;font-weight:600;margin-bottom:8px;}
+  .stage-body p{font-size:14.5px;color:var(--fg-dim);font-weight:300;}
+  .stage:last-child{border-left:1px solid transparent;}
+  @media (max-width:600px){.stage{grid-template-columns:1fr;gap:6px;padding-left:24px;}}
+
+  /* ---------- 07 CONTACT ---------- */
+  .contact-inner{text-align:left;}
+  .contact-links{margin-top:64px;border-top:1px solid var(--line);}
+  .contact-row{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:30px 0;border-bottom:1px solid var(--line);
+    transition:padding-left .4s cubic-bezier(.4,0,.2,1);
+  }
+  .contact-row:hover{padding-left:14px;}
+  .contact-row .c-label{font-size:12px;letter-spacing:.1em;color:var(--fg-faint);width:120px;flex-shrink:0;}
+  .contact-row .c-value{font-size:clamp(20px,3vw,30px);font-weight:500;font-family:'Manrope',sans-serif;flex:1;}
+  .contact-row .c-arrow{font-size:20px;color:var(--fg-faint);transition:transform .4s, color .4s;}
+  .contact-row:hover .c-arrow{transform:translateX(6px);color:var(--signal);}
+  .contact-row:hover .c-value{color:var(--signal);}
+  @media (max-width:600px){
+    .contact-row{flex-wrap:wrap;gap:8px;}
+    .contact-row .c-label{width:100%;}
+  }
+  .big-cta{
+    margin-top:80px;display:inline-block;font-size:clamp(28px,5vw,52px);font-weight:600;
+    font-family:'Manrope',sans-serif;border-bottom:2px solid var(--fg);padding-bottom:10px;
+    transition:color .4s, border-color .4s, transform .3s;
+  }
+  .big-cta:hover{color:var(--signal);border-color:var(--signal);}
+
+  footer{padding:56px 0 40px;border-top:1px solid var(--line);}
+  .footer-inner{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;}
+  .footer-brand{font-family:'Manrope',sans-serif;font-weight:700;font-size:15px;letter-spacing:.04em;}
+  .footer-role{font-size:12px;color:var(--fg-faint);margin-top:6px;letter-spacing:.06em;}
+  .footer-copy{font-size:12px;color:var(--fg-faint);}
+
+  .magnetic{will-change:transform;}
+
+  /* ---------- SHUBHAI: invite strips ---------- */
+  .ai-invite{
+    display:inline-flex;align-items:center;gap:14px;margin-top:56px;
+    padding:14px 20px 14px 14px;border:1px solid var(--line);border-radius:2px;
+    cursor:pointer;transition:border-color .35s, transform .35s;
+    opacity:0;animation:fadeUp .9s ease forwards;animation-delay:1.05s;
+  }
+  .ai-invite:hover{border-color:var(--signal);transform:translateY(-2px);}
+  .ai-invite .mini-bot{width:34px;height:34px;flex-shrink:0;}
+  .ai-invite .ai-invite-text{font-size:13px;color:var(--fg-dim);line-height:1.4;}
+  .ai-invite .ai-invite-text b{color:var(--fg);font-weight:600;}
+  .ai-invite .ai-invite-cta{font-size:12px;color:var(--signal);white-space:nowrap;margin-left:6px;}
+
+  .about-ask{
+    display:inline-flex;align-items:center;gap:10px;margin-top:8px;
+    font-size:14px;color:var(--fg-dim);cursor:pointer;border-bottom:1px solid var(--line);padding-bottom:3px;
+    transition:color .3s, border-color .3s;
+  }
+  .about-ask:hover{color:var(--signal);border-color:var(--signal);}
+
+  /* ---------- SHUBHAI: guide section ---------- */
+  .guide-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+  .guide-copy p{font-size:16px;color:var(--fg-dim);line-height:1.8;font-weight:300;max-width:440px;margin-bottom:28px;}
+  .guide-chip-row{display:flex;flex-wrap:wrap;gap:10px;}
+  .guide-chip{
+    font-size:13.5px;color:var(--fg);border:1px solid var(--line);padding:11px 18px;border-radius:2px;
+    cursor:pointer;transition:border-color .3s,background .3s,transform .3s;
+  }
+  .guide-chip:hover{border-color:var(--signal);background:var(--signal-dim);transform:translateY(-2px);}
+  .guide-visual{
+    border:1px solid var(--line);border-radius:8px;padding:40px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;
+    background:linear-gradient(160deg,#0a0a0c,#000);position:relative;overflow:hidden;min-height:280px;
+  }
+  .guide-visual::before{content:'';position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,var(--signal-dim),transparent 70%);top:-60px;right:-60px;}
+  .guide-visual .big-bot{width:96px;height:96px;}
+  .guide-visual span{font-size:12px;letter-spacing:.1em;color:var(--fg-faint);}
+  @media (max-width:860px){.guide-wrap{grid-template-columns:1fr;}}
+
+  /* ---------- SHUBHAI: robot avatar ---------- */
+  .bot-avatar{position:relative;}
+  .bot-avatar svg{width:100%;height:100%;display:block;}
+  .bot-avatar .bot-body{animation:botFloat 4.5s ease-in-out infinite;}
+  @keyframes botFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-3px);}}
+  .bot-avatar .bot-eye{animation:botBlink 5.5s infinite;transform-origin:center;}
+  @keyframes botBlink{0%,92%,100%{transform:scaleY(1);}94%{transform:scaleY(0.1);}96%{transform:scaleY(1);}}
+  .bot-avatar.thinking .bot-eye{animation:botThink 0.9s ease-in-out infinite;}
+  @keyframes botThink{0%,100%{opacity:1;}50%{opacity:.35;}}
+  .bot-avatar.responding .bot-glow{animation:botPulse 1.1s ease-in-out infinite;}
+  @keyframes botPulse{0%,100%{opacity:.35;transform:scale(1);}50%{opacity:.8;transform:scale(1.18);}}
+
+  /* ---------- SHUBHAI: floating launcher ---------- */
+  #shubhaiLauncher{
+    position:fixed;bottom:28px;right:28px;z-index:200;
+    display:flex;align-items:center;gap:12px;
+    background:#0d0d0f;border:1px solid var(--line);border-radius:2px;
+    padding:10px 20px 10px 10px;cursor:pointer;
+    box-shadow:0 10px 40px rgba(0,0,0,.5);
+    transition:border-color .35s, transform .35s;
+  }
+  #shubhaiLauncher:hover{border-color:var(--signal);transform:translateY(-2px);}
+  #shubhaiLauncher .launcher-bot{width:38px;height:38px;flex-shrink:0;}
+  #shubhaiLauncher .launcher-text{display:flex;flex-direction:column;line-height:1.25;}
+  #shubhaiLauncher .launcher-text b{font-size:13px;font-weight:600;font-family:'Manrope',sans-serif;}
+  #shubhaiLauncher .launcher-text small{font-size:10.5px;color:var(--fg-dim);}
+  #shubhaiLauncher.hide{transform:translateY(120px);opacity:0;pointer-events:none;}
+  @media (max-width:640px){
+    #shubhaiLauncher .launcher-text{display:none;}
+    #shubhaiLauncher{padding:9px;right:20px;bottom:20px;}
+  }
+
+  /* ---------- SHUBHAI: chat panel ---------- */
+  #shubhaiPanel{
+    position:fixed;bottom:28px;right:28px;z-index:201;
+    width:400px;max-width:calc(100vw - 40px);height:min(620px, 78vh);
+    background:#0a0a0b;border:1px solid var(--line);border-radius:16px;
+    display:flex;flex-direction:column;overflow:hidden;
+    box-shadow:0 30px 80px rgba(0,0,0,.6);
+    transform:translateY(24px) scale(.97);opacity:0;pointer-events:none;
+    transition:transform .4s cubic-bezier(.16,1,.3,1), opacity .3s ease;
+  }
+  #shubhaiPanel.open{transform:translateY(0) scale(1);opacity:1;pointer-events:auto;}
+  .shubhai-header{
+    display:flex;align-items:center;gap:12px;padding:18px 18px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,#0e0e10,#0a0a0b);
+  }
+  .shubhai-header .header-bot{width:38px;height:38px;flex-shrink:0;}
+  .shubhai-header .header-info{flex:1;line-height:1.3;}
+  .shubhai-header .header-info b{font-size:14px;font-weight:700;font-family:'Manrope',sans-serif;display:block;}
+  .shubhai-header .header-info span{font-size:11.5px;color:var(--fg-dim);}
+  .shubhai-status{display:flex;align-items:center;gap:5px;font-size:10.5px;color:var(--fg-dim);margin-top:2px;}
+  .shubhai-status .dot{width:6px;height:6px;border-radius:50%;background:#4fd67a;animation:dotPulse 2s infinite;}
+  @keyframes dotPulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+  .shubhai-close{background:none;border:none;color:var(--fg-dim);font-size:20px;cursor:pointer;padding:4px;line-height:1;transition:color .3s;}
+  .shubhai-close:hover{color:var(--fg);}
+
+  .shubhai-body{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px;}
+  .shubhai-body::-webkit-scrollbar{width:5px;}
+  .shubhai-body::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px;}
+
+  .msg{max-width:86%;font-size:14px;line-height:1.6;padding:11px 15px;border-radius:14px;white-space:pre-line;animation:msgIn .35s ease;}
+  @keyframes msgIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+  .msg-bot{align-self:flex-start;background:#161618;color:var(--fg);border-bottom-left-radius:4px;}
+  .msg-user{align-self:flex-end;background:var(--fg);color:#000;border-bottom-right-radius:4px;font-weight:400;}
+  .msg-typing{align-self:flex-start;background:#161618;padding:14px 16px;border-radius:14px;border-bottom-left-radius:4px;display:flex;gap:4px;}
+  .msg-typing span{width:6px;height:6px;background:var(--fg-dim);border-radius:50%;animation:typingDot 1.1s infinite;}
+  .msg-typing span:nth-child(2){animation-delay:.15s;}
+  .msg-typing span:nth-child(3){animation-delay:.3s;}
+  @keyframes typingDot{0%,60%,100%{transform:translateY(0);opacity:.4;}30%{transform:translateY(-4px);opacity:1;}}
+
+  .quick-qs{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px;}
+  .quick-q{
+    font-size:12.5px;color:var(--fg);border:1px solid var(--line);padding:9px 14px;border-radius:2px;
+    cursor:pointer;background:none;transition:border-color .3s,background .3s;
+  }
+  .quick-q:hover{border-color:var(--signal);background:var(--signal-dim);}
+
+  .contact-inline{
+    display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:12.5px;color:var(--signal);
+    border-bottom:1px solid var(--signal-dim);padding-bottom:2px;cursor:pointer;
+  }
+
+  .shubhai-inputbar{
+    display:flex;align-items:center;gap:10px;padding:14px 16px;border-top:1px solid var(--line);
+  }
+  .shubhai-inputbar input{
+    flex:1;background:#131315;border:1px solid var(--line);border-radius:2px;
+    padding:12px 16px;color:var(--fg);font-size:13.5px;font-family:'Inter',sans-serif;outline:none;
+    transition:border-color .3s;
+  }
+  .shubhai-inputbar input:focus{border-color:var(--signal);}
+  .shubhai-inputbar input::placeholder{color:var(--fg-faint);}
+  .shubhai-send{
+    width:38px;height:38px;border-radius:50%;background:var(--fg);border:none;color:#000;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;
+    transition:background .3s, transform .2s;
+  }
+  .shubhai-send:hover{background:var(--signal);}
+  .shubhai-send:active{transform:scale(.92);}
+
+  @media (max-width:640px){
+    #shubhaiPanel{
+      right:0;bottom:0;left:0;top:0;width:100%;max-width:100%;height:100%;border-radius:0;
+      transform:translateY(100%);
+    }
+    #shubhaiPanel.open{transform:translateY(0);}
+  }
+
+  .hero-label::before,.exploring li::before{border-radius:0}
+  .status{margin-bottom:12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-faint)}
+  .status.live{color:var(--signal)}
+  .exp-col li{display:flex;justify-content:space-between}
+  .exp-col li::after{content:'still learning';font-size:12px;color:var(--fg-faint)}
+  .btn-primary:hover{color:#000}
+  /* ---------- MOBILE ---------- */
+  html{-webkit-text-size-adjust:100%;overflow-x:hidden;}
+  .nav-toggle{padding:10px 0 10px 16px;}
+  .hero{min-height:100vh;min-height:100svh;}
+  @media (max-width:768px){
+    header.nav{padding:18px 0;}
+    .hero{padding-top:100px;padding-bottom:48px;}
+    .hero-label{margin-bottom:22px;}
+    .hero h1{font-size:clamp(34px,10.5vw,52px);line-height:1.1;}
+    .hero-sub{font-size:16px;margin-top:24px;}
+    .hero-cta{margin-top:32px;}
+    .scroll-hint{display:none;}
+    .ai-invite{display:flex;margin-top:36px;padding:12px 14px;border-radius:6px;flex-wrap:wrap;gap:10px;}
+    .ai-invite .ai-invite-text{flex:1 1 180px;}
+    .ai-invite .ai-invite-cta{margin-left:0;}
+    section{padding:72px 0;}
+    .sec-head{gap:14px;margin-bottom:36px;}
+    .sec-num{padding-top:8px;}
+    .sec-title{font-size:clamp(28px,8vw,38px);}
+    .sec-intro{font-size:15px;margin-top:0;margin-bottom:32px;}
+    .build-item{padding:32px 0;}
+    .build-item p{max-width:none;}
+    .project{padding:36px 0;gap:16px;}
+    .proj-index{display:none;}
+    .proj-desc{max-width:none;}
+    .proj-links{flex-wrap:wrap;}
+    .exp-col li{padding:13px 0;}
+    .phil-quote{font-size:21px;}
+    .principles{margin-top:48px;}
+    .about-grid p{font-size:16px;}
+    .journey{max-width:none;}
+    .guide-wrap{gap:32px;}
+    .guide-visual{min-height:200px;padding:28px;}
+    .contact-row{padding:22px 0;}
+    .contact-row .c-value{word-break:break-word;font-size:20px;}
+    .contact-row:hover{padding-left:0;}
+    .big-cta{margin-top:48px;font-size:26px;}
+    .footer-inner{flex-direction:column;align-items:flex-start;}
+    .mobile-menu{padding:0 24px env(safe-area-inset-bottom,0);}
+    .mobile-menu a{padding:6px 0;}
+  }
+  @media (max-width:520px){
+    .hero-cta{flex-direction:column;}
+    .hero-cta .btn{width:100%;justify-content:center;padding:16px 24px;}
+    .exp-grid{row-gap:40px;}
+  }
+  @media (max-width:640px){
+    #shubhaiPanel{height:100vh;height:100dvh;}
+    .shubhai-header{padding-top:max(18px,env(safe-area-inset-top));}
+    .shubhai-inputbar{padding-bottom:max(14px,env(safe-area-inset-bottom));}
+    .shubhai-inputbar input{font-size:16px;}
+    .msg{max-width:92%;}
+    #shubhaiLauncher{bottom:max(20px,env(safe-area-inset-bottom));}
+  }
+  @media (hover:none){
+    .project:hover{background:none;}
+    .project:hover .proj-title,.project:hover .proj-plate,.build-item:hover,.exp-col li:hover,.contact-row:hover{transform:none;}
+    .build-item:hover{padding-top:48px;}
+    .exp-col li:hover{padding-left:0;}
+  }
+
+  /* ---------- FIXES + ADDITIONS ---------- */
+  [hidden]{display:none !important;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--signal);outline-offset:3px;}
+  /* fix: hero words were clipping descenders (g, y, p) */
+  .hero-word{padding-bottom:.14em;margin-bottom:-.14em;}
+  /* fix: closed mobile menu was still reachable by keyboard */
+  .mobile-menu{visibility:hidden;transition:transform .5s cubic-bezier(.65,0,.35,1), visibility 0s .5s;}
+  .mobile-menu.open{visibility:visible;transition:transform .5s cubic-bezier(.65,0,.35,1), visibility 0s;}
+
+  .progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--signal);z-index:300;}
+
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px;}
+  .filter-btn{
+    background:none;border:1px solid var(--line);color:var(--fg-dim);padding:9px 16px;
+    font-size:12.5px;letter-spacing:.03em;border-radius:2px;cursor:pointer;font-family:inherit;
+    transition:color .3s,border-color .3s;
+  }
+  .filter-btn:hover,.filter-btn.active{color:var(--fg);border-color:var(--fg);}
+
+  .projects-list{border-top:1px solid var(--line);}
+  .project:first-child{border-top:none;}
+  .proj-links a.dl{color:var(--signal);border-color:var(--signal);}
+  .proj-note{font-size:12px;color:var(--fg-faint);margin-top:14px;max-width:480px;line-height:1.6;}
+  .proj-plate .fb{position:absolute;inset:0;width:100%;height:100%;transition:opacity .4s;}
+  .proj-plate .shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block;}
+  .proj-plate.has-shot .fb{opacity:0;}
+
+  .planned{padding-top:64px;}
+  .planned h3{font-size:13px;letter-spacing:.08em;color:var(--fg-faint);font-weight:500;margin-bottom:8px;}
+  .planned-row{
+    display:grid;grid-template-columns:1.1fr 1.6fr 1fr;gap:24px;align-items:baseline;
+    padding:22px 0;border-bottom:1px solid var(--line);
+  }
+  .planned-row b{font-family:'Manrope',sans-serif;font-weight:600;font-size:17px;}
+  .planned-row p{color:var(--fg-dim);font-size:14px;line-height:1.6;}
+  .planned-row span{font-size:12px;color:var(--fg-faint);}
+  @media (max-width:860px){.planned-row{grid-template-columns:1fr;gap:6px;}}
+
+  .exp-grid{grid-template-columns:repeat(3,1fr);gap:56px 56px;}
+  @media (max-width:860px){.exp-grid{grid-template-columns:repeat(2,1fr);row-gap:48px;}}
+  @media (max-width:520px){.exp-grid{grid-template-columns:1fr;}}
+
+  .gh-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);}
+  .repo{
+    display:flex;flex-direction:column;gap:12px;padding:28px;
+    border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .3s;
+  }
+  .repo:hover{background:var(--bg-alt);}
+  .repo h3{font-size:18px;font-weight:600;text-transform:capitalize;word-break:break-word;}
+  .repo p{font-size:14px;color:var(--fg-dim);line-height:1.6;flex:1;}
+  .repo .meta{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--fg-faint);}
+  .repo .lang::before{content:'';display:inline-block;width:7px;height:7px;background:var(--signal);margin-right:8px;}
+  .gh-all{display:inline-block;margin-top:40px;font-size:14px;border-bottom:1px solid var(--fg-faint);padding-bottom:2px;transition:color .3s,border-color .3s;}
+  .gh-all:hover{color:var(--signal);border-color:var(--signal);}
+  @media (max-width:900px){.gh-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.gh-grid{grid-template-columns:1fr;}.repo{padding:22px;}}
+
+  .to-top{
+    position:fixed;left:24px;bottom:28px;z-index:150;background:#0d0d0f;border:1px solid var(--line);color:var(--fg-dim);
+    font-size:11px;letter-spacing:.12em;padding:12px 14px;border-radius:2px;cursor:pointer;font-family:inherit;
+    opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s,color .3s,border-color .3s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .to-top:hover{color:var(--fg);border-color:var(--fg);}
+  @media (max-width:640px){.to-top{left:16px;bottom:max(20px,env(safe-area-inset-bottom));}}
+
+  /* ---------- AI GUIDE BOX: readable text ---------- */
+  .guide-visual{gap:16px;align-items:stretch;text-align:left;}
+  .guide-visual > *{position:relative;z-index:1;}
+  .guide-visual span{font-size:inherit;letter-spacing:normal;color:inherit;}
+  .guide-visual .big-bot{align-self:center;}
+  .gv-status{display:flex;align-items:center;justify-content:center;gap:8px;font-size:12px;letter-spacing:.12em;color:#cfcfca;font-weight:500;}
+  .gv-status i{width:6px;height:6px;background:#4fd67a;display:block;}
+  .gv-chat{display:flex;flex-direction:column;gap:10px;}
+  .gv-q,.gv-a{font-size:14px;line-height:1.55;padding:11px 15px;border-radius:12px;max-width:92%;}
+  .gv-q{align-self:flex-end;background:var(--fg);color:#000;border-bottom-right-radius:4px;}
+  .gv-a{align-self:flex-start;background:#1a1a1d;color:var(--fg);border:1px solid #2a2a2e;border-bottom-left-radius:4px;}
+  .gv-open{
+    align-self:center;background:none;border:1px solid var(--fg-faint);color:var(--fg);font-family:inherit;font-size:13px;
+    padding:11px 20px;border-radius:2px;cursor:pointer;transition:border-color .3s,color .3s;
+  }
+  .gv-open:hover{border-color:var(--signal);color:var(--signal);}
+  .guide-chip{font-family:inherit;background:none;}
+
+  /* ---------- CINEMATIC LOADER ---------- */
+  html.is-loading,html.is-loading body{overflow:hidden;}
+  .is-loading .hero-word span,.is-loading .hero-sub,.is-loading .hero-cta,.is-loading .ai-invite{animation-play-state:paused;}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+  #loader{
+    display:none;position:fixed;inset:0;z-index:1000;background:#050505;color:#fff;overflow:hidden;
+    font-family:'Manrope','Inter',sans-serif;opacity:1;transition:opacity .85s cubic-bezier(.4,0,.2,1);
+  }
+  .is-loading #loader,#loader.ld-fade{display:block;}
+  #loader.ld-fade{opacity:0;pointer-events:none;}
+  #ldCanvas{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .ld-vignette{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,.72) 100%);pointer-events:none;}
+
+  .ld-zoom{
+    position:absolute;inset:0;display:grid;place-items:center;
+    opacity:0;transform:scale(1.14);
+    transition:transform 2.6s cubic-bezier(.16,1,.3,1),opacity 1.2s ease;
+  }
+  .ld-in .ld-zoom{opacity:1;transform:scale(1);}
+  .ld-out .ld-zoom{
+    opacity:0;transform:scale(1.6);filter:blur(10px);
+    transition:transform .95s cubic-bezier(.7,0,.84,0),opacity .55s ease .3s,filter .9s ease;
+  }
+
+  .ld-stage{
+    --d:min(80vmin,560px);
+    position:relative;width:var(--d);height:var(--d);display:grid;place-items:center;
+    transform-style:preserve-3d;
+    transform:perspective(1100px) rotateX(calc(var(--my,0) * -7deg)) rotateY(calc(var(--mx,0) * 9deg));
+    will-change:transform;
+  }
+  .ld-ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);overflow:visible;}
+  .ld-ring circle{fill:none;stroke-dasharray:615.75;}
+  .ld-ring .trk{stroke:rgba(255,255,255,.10);stroke-width:.5;stroke-dashoffset:0;}
+  .ld-ring .glw{stroke:#4d8cff;stroke-opacity:.18;stroke-width:3;stroke-linecap:round;stroke-dashoffset:615.75;}
+  .ld-ring .prg{stroke:url(#ldGrad);stroke-width:1.1;stroke-linecap:round;stroke-dashoffset:615.75;}
+  .ld-ring line{stroke:rgba(255,255,255,.16);stroke-width:.5;}
+  .ld-ring line.on{stroke:rgba(165,198,255,.95);}
+
+  .ld-name{position:relative;z-index:2;text-align:center;transform-style:preserve-3d;}
+  .ld-line{
+    display:block;white-space:nowrap;font-weight:700;font-size:calc(var(--d) * .118);
+    letter-spacing:.07em;padding-left:.07em;line-height:1.08;transform-style:preserve-3d;
+    text-shadow:0 0 30px rgba(77,140,255,.35);
+  }
+  .ch{
+    display:inline-block;opacity:0;filter:blur(16px);
+    transform:translate3d(0,.35em,-80px) rotateX(-70deg);
+    transition:transform 1.3s cubic-bezier(.16,1,.3,1) var(--dl,0s),opacity 1s ease var(--dl,0s),filter 1.1s ease var(--dl,0s);
+  }
+  .ld-in .ch{opacity:1;filter:none;transform:translate3d(0,0,var(--z,0px)) rotateX(0);}
+  .ld-pct{
+    margin-top:calc(var(--d) * .06);font-size:calc(var(--d) * .062);font-weight:300;letter-spacing:.1em;
+    font-variant-numeric:tabular-nums;color:rgba(255,255,255,.85);min-width:3.4ch;
+    opacity:0;transition:opacity 1s ease 1.3s;
+  }
+  .ld-in .ld-pct{opacity:1;}
+  .ld-pct .u{font-size:.5em;margin-left:.2em;vertical-align:.55em;opacity:.55;}
+
+  .ld-tag{
+    position:absolute;left:0;right:0;bottom:calc(11vh + env(safe-area-inset-bottom,0px));text-align:center;
+    font-size:11px;letter-spacing:.42em;padding-left:.42em;color:rgba(255,255,255,.62);font-weight:500;
+    opacity:0;filter:blur(8px);transition:opacity 1.2s ease 1.5s,filter 1.2s ease 1.5s;
+  }
+  .ld-in .ld-tag{opacity:1;filter:none;}
+
+  .ld-hud{
+    position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;
+    padding:max(22px,env(safe-area-inset-top,0px)) 28px 0;font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.5);
+    opacity:0;transition:opacity 1s ease 1.2s;z-index:3;
+  }
+  .ld-in .ld-hud{opacity:1;}
+  .ld-skip{
+    background:none;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.75);font-family:inherit;
+    font-size:11px;letter-spacing:.2em;padding:10px 16px;border-radius:2px;cursor:pointer;transition:color .3s,border-color .3s;
+  }
+  .ld-skip:hover{color:#fff;border-color:#fff;}
+  .ld-skip:focus-visible{outline:2px solid #4d8cff;outline-offset:3px;}
+
+  .ld-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.08);z-index:3;}
+  .ld-bar i{display:block;height:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,rgba(255,255,255,.9),#4d8cff 60%,#8b5cff);}
+  .ld-out .ld-hud,.ld-out .ld-bar,.ld-out .ld-tag{opacity:0;transition:opacity .35s ease;}
+
+  .ld-flash{position:absolute;inset:0;opacity:0;z-index:4;pointer-events:none;background:radial-gradient(circle at 50% 50%,#fff 0,#fff 38%,#dce7ff 100%);}
+
+  @media (max-width:640px){
+    .ld-tag{font-size:10px;letter-spacing:.32em;padding-left:.32em;}
+    .ld-hud{padding-left:20px;padding-right:20px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .ld-zoom{transform:none;}
+    .ch{filter:none;transform:none;}
+  }
+</style>
+<script>
+  /* project screenshots: try a local file first (images/sky-qr.jpg etc), then a live screenshot, else keep the drawn plate */
+  function shotFallback(img){
+    if(!img.dataset.tried && img.dataset.remote){ img.dataset.tried='1'; img.src=img.dataset.remote; }
+    else { img.remove(); }
+  }
+</script>
+</head>
+<body>
+
+<!-- CINEMATIC LOADER -->
+<div id="loader" role="status" aria-live="polite" aria-busy="true">
+  <span class="sr">Loading Shubham Yadav's portfolio</span>
+  <span class="sr" id="ldLive"></span>
+  <canvas id="ldCanvas" aria-hidden="true"></canvas>
+  <div class="ld-vignette"></div>
+  <div class="ld-hud" aria-hidden="true"><span>SY / PORTFOLIO 2026</span><button type="button" class="ld-skip" id="ldSkip" aria-hidden="false">SKIP</button></div>
+  <div class="ld-zoom">
+    <div class="ld-stage" id="ldStage">
+      <svg class="ld-ring" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><linearGradient id="ldGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#4d8cff"/><stop offset="1" stop-color="#8b5cff"/></linearGradient></defs>
+        <circle class="trk" cx="100" cy="100" r="98"/>
+        <g id="ldTicks"></g>
+        <circle class="glw" id="ldGlow" cx="100" cy="100" r="98"/>
+        <circle class="prg" id="ldProg" cx="100" cy="100" r="98"/>
+      </svg>
+      <div class="ld-name">
+        <span class="sr">Shubham Yadav</span>
+        <span class="ld-line" data-t="SHUBHAM" aria-hidden="true"></span>
+        <span class="ld-line" data-t="YADAV" aria-hidden="true"></span>
+        <div class="ld-pct" aria-hidden="true"><span id="ldNum">0</span><span class="u">%</span></div>
+      </div>
+    </div>
+    <div class="ld-tag" aria-hidden="true">CRAFTING DIGITAL EXPERIENCES</div>
+  </div>
+  <div class="ld-bar" aria-hidden="true"><i id="ldBar"></i></div>
+  <div class="ld-flash" id="ldFlash"></div>
+</div>
+
+<script>
+  /* Shared GitHub fetch: the loader preloads it, the GitHub section reuses the same promise */
+  (function () {
+    var USER = 'Shubham1-yadav', HIDE = ['shubham1-yadav', 'ethereal'], p = null;
+    window.loadRepos = function () {
+      if (p) return p;
+      p = (async function () {
+        try { var c = sessionStorage.getItem('gh_repos'); if (c) return JSON.parse(c); } catch (e) {}
+        var res = await fetch('https://api.github.com/users/' + USER + '/repos?per_page=100&sort=pushed');
+        if (!res.ok) throw new Error('GitHub API ' + res.status);
+        var data = await res.json();
+        var list = data.filter(function (r) { return !r.fork && HIDE.indexOf(r.name.toLowerCase()) === -1; }).slice(0, 9);
+        if (!list.length) throw new Error('empty');
+        try { sessionStorage.setItem('gh_repos', JSON.stringify(list)); } catch (e) {}
+        return list;
+      })();
+      return p;
+    };
+  })();
+</script>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var L = document.getElementById('loader');
+  if (!L) { root.classList.remove('is-loading'); return; }
+
+  try {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var revealed = false, finishing = false, skipped = false;
+    var inertEls = [];
+
+    /* ---------- build the split letters ---------- */
+    L.querySelectorAll('.ld-line').forEach(function (line, li) {
+      var txt = line.getAttribute('data-t');
+      line.textContent = '';
+      for (var i = 0; i < txt.length; i++) {
+        var sp = document.createElement('span');
+        sp.className = 'ch';
+        sp.textContent = txt.charAt(i);
+        sp.style.setProperty('--dl', (0.45 + (li ? 7 : 0) * 0.065 + i * 0.065).toFixed(3) + 's');
+        sp.style.setProperty('--z', (Math.sin((i / Math.max(1, txt.length - 1)) * Math.PI) * 34 - 6).toFixed(1) + 'px');
+        line.appendChild(sp);
+      }
+    });
+
+    /* ---------- ring ticks ---------- */
+    var C = 2 * Math.PI * 98;
+    var prog = document.getElementById('ldProg'), glow = document.getElementById('ldGlow');
+    var ticksG = document.getElementById('ldTicks'), NS = 'http://www.w3.org/2000/svg';
+    var TICKS = 72, tickEls = [];
+    for (var t = 0; t < TICKS; t++) {
+      var a = (t / TICKS) * Math.PI * 2, major = t % 6 === 0, r1 = 101, r2 = major ? 105 : 103.2;
+      var ln = document.createElementNS(NS, 'line');
+      ln.setAttribute('x1', (100 + Math.cos(a) * r1).toFixed(2)); ln.setAttribute('y1', (100 + Math.sin(a) * r1).toFixed(2));
+      ln.setAttribute('x2', (100 + Math.cos(a) * r2).toFixed(2)); ln.setAttribute('y2', (100 + Math.sin(a) * r2).toFixed(2));
+      ticksG.appendChild(ln); tickEls.push(ln);
+    }
+    var tickLit = 0;
+
+    var numEl = document.getElementById('ldNum'), barEl = document.getElementById('ldBar');
+    var liveEl = document.getElementById('ldLive'), stage = document.getElementById('ldStage');
+    var flash = document.getElementById('ldFlash');
+
+    /* ---------- REAL loading progress (no fake timer) ---------- */
+    var FONT_FACES = ['300 1em Inter', '400 1em Inter', '500 1em Inter', '500 1em Manrope', '600 1em Manrope', '700 1em Manrope'];
+    var fontsDone = 0, ghDone = 0;
+    function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+    if (document.fonts && document.fonts.load) {
+      FONT_FACES.forEach(function (f) {
+        Promise.race([document.fonts.load(f, 'SHUBHAMYADAVabcdeABC0123'), sleep(4000)])
+          .catch(function () {}).then(function () { fontsDone++; });
+      });
+    } else { fontsDone = FONT_FACES.length; }
+    Promise.race([window.loadRepos ? window.loadRepos() : Promise.resolve(), sleep(1200)])
+      .catch(function () {}).then(function () { ghDone = 1; });
+
+    function realProgress() {
+      var doc = document.readyState === 'complete' ? 1 : document.readyState === 'interactive' ? 0.5 : 0;
+      return 0.35 * doc + 0.40 * (fontsDone / FONT_FACES.length) + 0.25 * ghDone;
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      if (revealed) return;
+      inertEls = Array.prototype.slice.call(document.querySelectorAll('header.nav, .mobile-menu, main, footer, #shubhaiLauncher, #shubhaiPanel, #toTop'));
+      inertEls.forEach(function (el) { el.inert = true; });
+    });
+
+    /* ---------- canvas scene ---------- */
+    var cv = document.getElementById('ldCanvas'), ctx = cv.getContext('2d');
+    var W = 0, H = 0, DPR = 1, cx = 0, cy = 0, D = 0, R0 = 0, gridGrad = null, parts = [];
+    var tx = 0, ty = 0, mx = 0, my = 0;
+
+    function resize() {
+      W = cv.clientWidth; H = cv.clientHeight;
+      DPR = Math.min(window.devicePixelRatio || 1, W < 700 ? 1.5 : 2);
+      cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      D = Math.min(Math.min(W, H) * 0.8, 560); cx = W / 2; cy = H / 2; R0 = D * 0.30;
+      var hy = Math.min(cy + D * 0.62, H * 0.84);
+      gridGrad = ctx.createLinearGradient(0, hy, 0, H);
+      gridGrad.addColorStop(0, 'rgba(90,140,255,0)'); gridGrad.addColorStop(1, 'rgba(90,140,255,0.26)');
+      var n = Math.round(Math.min(110, Math.max(40, (W * H) / 14000)));
+      parts = [];
+      for (var i = 0; i < n; i++) parts.push({ x: Math.random() * W, y: Math.random() * H, z: 0.2 + Math.random() * 0.8, vx: (Math.random() - 0.5) * 0.08, vy: -(0.05 + Math.random() * 0.18), ph: Math.random() * 6.28 });
+    }
+
+    function onMove(e) { tx = (e.clientX / Math.max(1, W) - 0.5) * 2; ty = (e.clientY / Math.max(1, H) - 0.5) * 2; }
+    if (!reduce) { window.addEventListener('pointermove', onMove, { passive: true }); }
+    window.addEventListener('resize', resize);
+    resize();
+
+    /* unit sphere geometry */
+    var LAT = [-60, -40, -20, 0, 20, 40, 60], LON = 12, SEG = 44;
+
+    function easeIn3(x) { return x * x * x; }
+    function smooth(a, b, x) { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); }
+
+    function frame(t, dt, exp) {
+      ctx.clearRect(0, 0, W, H);
+      mx += (tx - mx) * Math.min(1, dt * 4); my += (ty - my) * Math.min(1, dt * 4);
+      stage.style.setProperty('--mx', mx.toFixed(3)); stage.style.setProperty('--my', my.toFixed(3));
+
+      var e = easeIn3(exp);
+      var R = R0 * (1 + 9 * e);
+      var boost = 1 + exp * 2.2;
+      ctx.globalCompositeOperation = 'lighter';
+
+      /* floor grid */
+      var hy = Math.min(cy + D * 0.62, H * 0.84);
+      ctx.strokeStyle = gridGrad; ctx.lineWidth = 1; ctx.globalAlpha = 1 - exp * 0.6;
+      ctx.beginPath();
+      for (var i = -16; i <= 16; i++) { ctx.moveTo(cx, hy); ctx.lineTo(cx + i * W * 0.12, H); }
+      var off = (t * 0.12) % 1, rows = 9;
+      for (var k = 0; k < rows; k++) {
+        var yy = hy + (H - hy) * Math.pow((k + off) / rows, 2.2);
+        ctx.moveTo(0, yy); ctx.lineTo(W, yy);
+      }
+      ctx.stroke(); ctx.globalAlpha = 1;
+
+      /* core glow */
+      var gr = R * 2.7, g = ctx.createRadialGradient(cx, cy, R * 0.15, cx, cy, gr);
+      g.addColorStop(0, 'rgba(70,120,255,' + Math.min(1, 0.24 * boost) + ')');
+      g.addColorStop(0.45, 'rgba(115,80,255,' + Math.min(1, 0.08 * boost) + ')');
+      g.addColorStop(1, 'rgba(5,5,5,0)');
+      ctx.fillStyle = g; ctx.fillRect(cx - gr, cy - gr, gr * 2, gr * 2);
+
+      /* particles + thin links */
+      ctx.fillStyle = 'rgba(190,210,255,0.8)';
+      var px = [], py = [];
+      for (i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        p.x += (p.vx + Math.sin(t * 0.6 + p.ph) * 0.05) * dt * 60 * p.z;
+        p.y += p.vy * dt * 60 * p.z;
+        if (p.y < -10) { p.y = H + 10; p.x = Math.random() * W; }
+        if (p.x < -10) p.x = W + 10; if (p.x > W + 10) p.x = -10;
+        var sx = p.x + mx * 22 * p.z, sy = p.y + my * 22 * p.z;
+        px.push(sx); py.push(sy);
+        ctx.globalAlpha = (0.25 + 0.6 * p.z) * (1 - exp * 0.5);
+        var sz = 0.8 + p.z * 1.6;
+        ctx.fillRect(sx, sy, sz, sz);
+      }
+      ctx.globalAlpha = 1; ctx.lineWidth = 0.6;
+      for (i = 0; i < parts.length; i++) {
+        if (parts[i].z < 0.55) continue;
+        for (var j = i + 1; j < parts.length; j++) {
+          if (parts[j].z < 0.55) continue;
+          var dx = px[i] - px[j], dy = py[i] - py[j], dd = dx * dx + dy * dy;
+          if (dd < 9000) {
+            ctx.strokeStyle = 'rgba(120,165,255,' + (0.16 * (1 - dd / 9000)) + ')';
+            ctx.beginPath(); ctx.moveTo(px[i], py[i]); ctx.lineTo(px[j], py[j]); ctx.stroke();
+          }
+        }
+      }
+
+      /* projection */
+      var rotY = t * 0.35 + mx * 0.6, rotX = 0.38 + my * 0.35;
+      var cY = Math.cos(rotY), sY = Math.sin(rotY), cX = Math.cos(rotX), sX = Math.sin(rotX), f = R * 3.4;
+      function proj(x, y, z) {
+        var x1 = x * cY + z * sY, z1 = -x * sY + z * cY;
+        var y1 = y * cX - z1 * sX, z2 = y * sX + z1 * cX;
+        var s = f / (f - z2);
+        return [cx + x1 * s, cy + y1 * s, z2 / R];
+      }
+
+      /* wireframe sphere, batched into 3 depth buckets */
+      var paths = [new Path2D(), new Path2D(), new Path2D()], dots = new Path2D(), prev, cur, b, a, ph, th, la, xx, yy, zz, c;
+      for (i = 0; i < LAT.length; i++) {
+        la = LAT[i] * Math.PI / 180; yy = Math.sin(la) * R; c = Math.cos(la) * R; prev = null;
+        for (j = 0; j <= SEG; j++) {
+          th = (j / SEG) * Math.PI * 2; cur = proj(Math.cos(th) * c, yy, Math.sin(th) * c);
+          if (prev) { b = (cur[2] + prev[2]) / 2; b = b < -0.25 ? 0 : b < 0.35 ? 1 : 2; paths[b].moveTo(prev[0], prev[1]); paths[b].lineTo(cur[0], cur[1]); }
+          prev = cur;
+        }
+      }
+      for (i = 0; i < LON; i++) {
+        th = (i / LON) * Math.PI * 2; prev = null;
+        for (j = 0; j <= SEG; j++) {
+          la = -Math.PI / 2 + (j / SEG) * Math.PI; c = Math.cos(la) * R;
+          cur = proj(Math.cos(th) * c, Math.sin(la) * R, Math.sin(th) * c);
+          if (prev) { b = (cur[2] + prev[2]) / 2; b = b < -0.25 ? 0 : b < 0.35 ? 1 : 2; paths[b].moveTo(prev[0], prev[1]); paths[b].lineTo(cur[0], cur[1]); }
+          prev = cur;
+        }
+      }
+      for (i = 0; i < LAT.length; i++) {
+        la = LAT[i] * Math.PI / 180; yy = Math.sin(la) * R; c = Math.cos(la) * R;
+        for (j = 0; j < LON; j++) {
+          th = (j / LON) * Math.PI * 2; cur = proj(Math.cos(th) * c, yy, Math.sin(th) * c);
+          if (cur[2] > 0) dots.rect(cur[0] - 1, cur[1] - 1, 2, 2);
+        }
+      }
+      ctx.lineWidth = 1;
+      var cols = ['rgba(110,150,255,', 'rgba(120,165,255,', 'rgba(185,205,255,'], als = [0.10, 0.24, 0.6];
+      for (b = 0; b < 3; b++) { ctx.strokeStyle = cols[b] + Math.min(1, als[b] * boost) + ')'; ctx.stroke(paths[b]); }
+      ctx.fillStyle = 'rgba(255,255,255,' + Math.min(1, 0.85 * boost) + ')'; ctx.fill(dots);
+
+      /* orbit rings + satellite */
+      function ring(r, ax, az, spin, color, sat) {
+        var pts = [], n = 90, q, ang, X, Y, Z, y2, z2, x3, y3;
+        ctx.beginPath();
+        for (q = 0; q <= n; q++) {
+          ang = (q / n) * Math.PI * 2 + spin; X = Math.cos(ang) * r * R; Y = 0; Z = Math.sin(ang) * r * R;
+          y2 = Y * Math.cos(ax) - Z * Math.sin(ax); z2 = Y * Math.sin(ax) + Z * Math.cos(ax);
+          x3 = X * Math.cos(az) - y2 * Math.sin(az); y3 = X * Math.sin(az) + y2 * Math.cos(az);
+          var pp = proj(x3, y3, z2);
+          if (q === 0) ctx.moveTo(pp[0], pp[1]); else ctx.lineTo(pp[0], pp[1]);
+        }
+        ctx.strokeStyle = color; ctx.lineWidth = 1; ctx.stroke();
+        if (sat) {
+          ang = t * 0.9 + spin; X = Math.cos(ang) * r * R; Z = Math.sin(ang) * r * R;
+          y2 = -Z * Math.sin(ax); z2 = Z * Math.cos(ax);
+          x3 = X * Math.cos(az) - y2 * Math.sin(az); y3 = X * Math.sin(az) + y2 * Math.cos(az);
+          var sp = proj(x3, y3, z2), rr = Math.max(8, R * 0.09);
+          var sg = ctx.createRadialGradient(sp[0], sp[1], 0, sp[0], sp[1], rr);
+          sg.addColorStop(0, 'rgba(255,255,255,0.95)'); sg.addColorStop(0.25, 'rgba(120,160,255,0.5)'); sg.addColorStop(1, 'rgba(120,160,255,0)');
+          ctx.fillStyle = sg; ctx.fillRect(sp[0] - rr, sp[1] - rr, rr * 2, rr * 2);
+        }
+      }
+      ring(1.32, 1.15, 0.35, t * 0.12, 'rgba(139,92,255,' + Math.min(1, 0.30 * boost) + ')', true);
+      ring(1.62, 0.35, -0.6, -t * 0.08, 'rgba(77,140,255,' + Math.min(1, 0.22 * boost) + ')', false);
+
+      /* white-hot core as the sphere expands */
+      if (exp > 0) {
+        var cg = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 1.1);
+        cg.addColorStop(0, 'rgba(255,255,255,' + Math.min(1, exp * exp * 1.4) + ')'); cg.addColorStop(1, 'rgba(255,255,255,0)');
+        ctx.fillStyle = cg; ctx.fillRect(cx - R * 1.1, cy - R * 1.1, R * 2.2, R * 2.2);
+      }
+      ctx.globalCompositeOperation = 'source-over';
+    }
+
+    /* ---------- finish + cleanup ---------- */
+    var raf = 0;
+    function cleanup() {
+      cancelAnimationFrame(raf);
+      window.removeEventListener('pointermove', onMove);
+      window.removeEventListener('resize', resize);
+      document.removeEventListener('keydown', onKey);
+      if (L.parentNode) L.parentNode.removeChild(L);
+      try { window.dispatchEvent(new Event('loader:done')); } catch (e) {}
+    }
+    function reveal(fast) {
+      if (revealed) return; revealed = true;
+      inertEls.forEach(function (el) { el.inert = false; });
+      L.setAttribute('aria-busy', 'false');
+      if (fast) L.style.transitionDuration = '.4s';
+      L.classList.add('ld-fade');
+      root.classList.remove('is-loading');
+      setTimeout(cleanup, fast ? 520 : 950);
+    }
+    function onKey(e) { if (e.key === 'Escape') skip(); }
+    function skip() { if (revealed) return; skipped = true; finishing = true; reveal(true); }
+    document.addEventListener('keydown', onKey);
+    document.getElementById('ldSkip').addEventListener('click', skip);
+
+    /* ---------- main loop: shown value never runs ahead of real progress ---------- */
+    var shown = 0, last = performance.now(), finishStart = 0, lastAnn = -1, SPEED = 0.8;
+    requestAnimationFrame(function () { requestAnimationFrame(function () { L.classList.add('ld-in'); }); });
+    if (reduce) { L.classList.add('ld-in'); }
+
+    function tick(now) {
+      if (revealed) return;
+      var dt = Math.min(0.05, (now - last) / 1000); last = now;
+      var target = realProgress();
+      shown += Math.min(Math.max(0, target - shown), SPEED * dt);
+      var pct = shown >= 0.9999 ? 100 : Math.floor(shown * 100);
+      numEl.textContent = pct;
+      var off = C * (1 - shown);
+      prog.style.strokeDashoffset = off; glow.style.strokeDashoffset = off;
+      barEl.style.transform = 'scaleX(' + shown.toFixed(4) + ')';
+      var lit = Math.floor(shown * TICKS);
+      while (tickLit < lit && tickLit < TICKS) { tickEls[tickLit].setAttribute('class', 'on'); tickLit++; }
+      if (pct % 25 === 0 && pct !== lastAnn) { lastAnn = pct; liveEl.textContent = 'Loading ' + pct + ' percent'; }
+
+      var exp = 0;
+      if (shown >= 0.9999 && !finishing) {
+        finishing = true; finishStart = now;
+        L.classList.add('ld-out');
+        if (reduce) { reveal(true); return; }
+      }
+      if (finishing && finishStart) {
+        exp = Math.min(1, (now - finishStart) / 1100);
+        flash.style.opacity = smooth(0.55, 1, exp).toFixed(3);
+        if (exp >= 1) { reveal(false); return; }
+      }
+      if (!reduce) frame(now / 1000, dt, exp);
+      raf = requestAnimationFrame(tick);
+    }
+    if (reduce) { cv.style.display = 'none'; }
+    raf = requestAnimationFrame(tick);
+
+    /* failsafe: never trap the visitor behind the loader */
+    setTimeout(function () { if (!revealed) { finishing = true; reveal(true); } }, 14000);
+  } catch (err) {
+    root.classList.remove('is-loading');
+    if (L.parentNode) L.parentNode.removeChild(L);
+  }
+})();
+</script>
+
+
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="siteNav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="nav-logo">SHUBHAM YADAV</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">MENU</button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#work">Work</a>
+  <a href="#expertise">Expertise</a>
+  <a href="#github">GitHub</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="border-top:none;padding-bottom:60px;">
+    <div class="wrap">
+      <div class="hero-label">Computer science student, AI and ML</div>
+      <h1 id="heroHeadline">I'm learning machine learning by building real things.</h1>
+      <p class="hero-sub">I'm a first-year CSE (AI &amp; ML) student. I build web tools and an Android app while I learn machine learning. Four projects are live, the AI and ML ones are next, and everything in my skill list is still being learned.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary magnetic">View My Work</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Let's Connect</a>
+      </div>
+      <div class="ai-invite" id="aiInviteHero">
+        <span class="mini-bot bot-avatar" id="miniBotHero"></span>
+        <span class="ai-invite-text">Don't want to browse? <b>Meet ShubhAI</b>, ask my AI assistant.</span>
+        <span class="ai-invite-cta">ASK SHUBHAI →</span>
+      </div>
+    </div>
+    <div class="scroll-hint"><span class="line"></span>SCROLL TO EXPLORE</div>
+  </section>
+
+  <!-- 01 WHAT I BUILD -->
+  <section id="build">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">What I'm working toward.</h2>
+      </div>
+      <p class="sec-intro reveal">I want to build complete AI products: data, model, API and interface. These are the three areas I'm studying to get there.</p>
+    </div>
+    <div class="build-grid reveal">
+      <div class="build-item">
+        <div class="tag">01</div>
+        <h3>Machine Learning</h3>
+        <p>Building predictive models and intelligent systems using Python, data processing, feature engineering, model training and evaluation.</p>
+      </div>
+      <div class="build-item">
+        <div class="tag">02</div>
+        <h3>AI Applications</h3>
+        <p>Building practical AI-powered applications that combine machine learning, APIs, automation and modern software architectures.</p>
+      </div>
+      <div class="build-item">
+        <div class="tag">03</div>
+        <h3>Software Engineering</h3>
+        <p>Turning ideas into usable products: web tools, an Android app, clean backend systems, APIs, databases and responsive interfaces.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 PROJECTS -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">Projects</h2>
+      </div>
+      <p class="sec-intro reveal">Four projects are built and live, including an Android app. The AI and ML projects at the bottom are planned and not built yet.</p>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-f="all">All</button>
+        <button class="filter-btn" data-f="web">Web</button>
+        <button class="filter-btn" data-f="app">Android app</button>
+        <button class="filter-btn" data-f="ai">AI / ML (planned)</button>
+      </div>
+
+      <div class="projects-list">
+
+        <article class="project reveal" data-cat="web">
+          <div class="proj-index">01</div>
+          <div>
+            <div class="status live">live</div>
+            <h3 class="proj-title">Sky QR</h3>
+            <p class="proj-desc">A free QR code generator with 11 code types: link, text, Wi-Fi, WhatsApp, Instagram, YouTube, phone, SMS, email, map location and contact card. Add a logo, pick colours and patterns, and download PNG, SVG, JPG or WebP up to 3000 px. Codes are generated inside the browser, nothing is uploaded.</p>
+            <div class="proj-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SEO</span><span>Vercel</span></div>
+            <div class="proj-links"><a href="https://sky-qr.vercel.app" target="_blank" rel="noopener">Open sky-qr.vercel.app</a></div>
+          </div>
+          <div class="proj-plate">
+            <svg class="fb" viewBox="0 0 200 150" aria-hidden="true">
+              <g fill="none" stroke="#5fd4a8" stroke-width="2" opacity=".8"><rect x="62" y="30" width="28" height="28"/><rect x="110" y="30" width="28" height="28"/><rect x="62" y="78" width="28" height="28"/></g>
+              <g fill="#5fd4a8" opacity=".8"><rect x="70" y="38" width="12" height="12"/><rect x="118" y="38" width="12" height="12"/><rect x="70" y="86" width="12" height="12"/><rect x="110" y="78" width="8" height="8"/><rect x="126" y="78" width="8" height="8"/><rect x="118" y="94" width="8" height="8"/><rect x="134" y="98" width="8" height="8"/><rect x="102" y="98" width="8" height="8"/></g>
+            </svg>
+            <img class="shot" alt="Screenshot of the Sky QR website" loading="lazy" src="images/sky-qr.jpg" data-remote="https://image.thum.io/get/width/900/crop/675/noanimate/https://sky-qr.vercel.app/" onload="this.parentNode.classList.add('has-shot')" onerror="shotFallback(this)">
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="web">
+          <div class="proj-index">02</div>
+          <div>
+            <div class="status live">live</div>
+            <h3 class="proj-title">Sky NFC, Digital Student Profile</h3>
+            <p class="proj-desc">A personal profile page made to open from an NFC tap. It has a dark intro screen with video and audio, one-tap links to call, WhatsApp, Instagram, LinkedIn and GitHub, a save-contact button, and a download card for my Android app.</p>
+            <div class="proj-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>NFC</span><span>Vercel</span></div>
+            <div class="proj-links"><a href="https://sky-nfc.vercel.app" target="_blank" rel="noopener">Open sky-nfc.vercel.app</a></div>
+          </div>
+          <div class="proj-plate">
+            <svg class="fb" viewBox="0 0 200 150" aria-hidden="true">
+              <g fill="none" stroke="#5fd4a8" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M82 52 a32 32 0 0 1 0 46"/><path d="M96 40 a52 52 0 0 1 0 70"/><path d="M110 28 a72 72 0 0 1 0 94"/></g>
+              <circle cx="70" cy="75" r="5" fill="#5fd4a8" opacity=".8"/>
+            </svg>
+            <img class="shot" alt="Screenshot of the Sky NFC profile page" loading="lazy" src="images/sky-nfc.jpg" data-remote="https://image.thum.io/get/width/900/crop/675/noanimate/https://sky-nfc.vercel.app/" onload="this.parentNode.classList.add('has-shot')" onerror="shotFallback(this)">
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="app">
+          <div class="proj-index">03</div>
+          <div>
+            <div class="status live">released, android app</div>
+            <h3 class="proj-title">Multi Download</h3>
+            <p class="proj-desc">An Android app I built and released as an APK. Free to install, around 26 MB, and the download is hosted on GitHub Releases.</p>
+            <div class="proj-tech"><span>Android</span><span>APK</span><span>GitHub Releases</span></div>
+            <div class="proj-links"><a class="dl" href="https://github.com/Shubham1-yadav/Ethereal/releases/download/V1/Multi.Download.apk" rel="noopener">Download APK</a></div>
+            <p class="proj-note">If your phone asks, allow "Install unknown apps" for your browser. Install only from this link.</p>
+          </div>
+          <div class="proj-plate">
+            <svg class="fb" viewBox="0 0 200 150" aria-hidden="true">
+              <g fill="none" stroke="#5fd4a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".8"><rect x="70" y="22" width="60" height="106" rx="8"/><path d="M100 56 v34 M86 78 l14 14 l14 -14"/><path d="M92 114 h16"/></g>
+            </svg>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="web">
+          <div class="proj-index">04</div>
+          <div>
+            <div class="status live">live</div>
+            <h3 class="proj-title">Shiv Electricals Website</h3>
+            <p class="proj-desc">A website I built and published myself.</p>
+            <div class="proj-tech"><span>Web development</span></div>
+            <div class="proj-links"><a href="https://shiv-electricals.online/" target="_blank" rel="noopener">Visit shiv-electricals.online</a></div>
+          </div>
+          <div class="proj-plate">
+            <svg class="fb" viewBox="0 0 200 150" aria-hidden="true">
+              <polygon points="108,24 78,82 98,82 90,126 124,64 102,64" fill="none" stroke="#5fd4a8" stroke-width="2" stroke-linejoin="round" opacity=".8"/>
+            </svg>
+            <img class="shot" alt="Screenshot of the Shiv Electricals website" loading="lazy" src="images/shiv-electricals.jpg" data-remote="https://image.thum.io/get/width/900/crop/675/noanimate/https://shiv-electricals.online/" onload="this.parentNode.classList.add('has-shot')" onerror="shotFallback(this)">
+          </div>
+        </article>
+
+      </div>
+
+      <div class="planned reveal" data-cat="ai">
+        <h3>PLANNED, NOT BUILT YET</h3>
+        <div class="planned-row"><b>AI Video Intelligence Platform</b><p>A machine-learning powered platform for analyzing video content and generating structured insights.</p><span>Python, Machine Learning, FastAPI, React</span></div>
+        <div class="planned-row"><b>AI Recommendation Engine</b><p>A recommendation system using user behavior and similarity modeling to surface relevant content.</p><span>Python, Machine Learning, SQL</span></div>
+        <div class="planned-row"><b>Intelligent Content Search System</b><p>A search and discovery app using embeddings, semantic search and intelligent ranking.</p><span>Python, NLP, Embeddings, SQL</span></div>
+        <div class="planned-row"><b>Machine Learning Prediction System</b><p>A complete ML pipeline: preprocessing, training and evaluation, delivered through a working app interface.</p><span>Python, Pandas, NumPy, Scikit-learn</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 EXPERTISE -->
+  <section id="expertise">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">Still learning.</h2>
+      </div>
+      <p class="sec-intro reveal">Nothing here is mastered yet. This is what I'm working through right now.</p>
+      <div class="exp-grid reveal">
+        <div class="exp-col">
+          <h3>AI &amp; MACHINE LEARNING</h3>
+          <ul><li>Machine Learning</li><li>Deep Learning</li><li>NLP</li><li>Recommendation Systems</li><li>Model Evaluation</li><li>Data Preprocessing</li></ul>
+        </div>
+        <div class="exp-col">
+          <h3>PROGRAMMING</h3>
+          <ul><li>Python</li><li>C</li><li>JavaScript</li><li>C++</li><li>Java</li><li>SQL</li></ul>
+        </div>
+        <div class="exp-col">
+          <h3>DATA &amp; ML STACK</h3>
+          <ul><li>NumPy</li><li>Pandas</li><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li></ul>
+        </div>
+        <div class="exp-col">
+          <h3>WEB</h3>
+          <ul><li>HTML</li><li>CSS</li><li>React</li><li>Responsive Design</li><li>SEO Basics</li></ul>
+        </div>
+        <div class="exp-col">
+          <h3>BACKEND &amp; DATA</h3>
+          <ul><li>FastAPI</li><li>REST APIs</li><li>MongoDB</li><li>Firebase</li></ul>
+        </div>
+        <div class="exp-col">
+          <h3>APPS &amp; TOOLS</h3>
+          <ul><li>Android App Building</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Vercel</li><li>Netlify</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 GITHUB -->
+  <section id="github">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title">On GitHub.</h2>
+      </div>
+      <p class="sec-intro reveal" id="ghMeta">Loading my public repositories.</p>
+      <div class="gh-grid reveal" id="ghGrid"></div>
+      <a class="gh-all reveal" href="https://github.com/Shubham1-yadav?tab=repositories" target="_blank" rel="noopener">See every repository on GitHub →</a>
+    </div>
+  </section>
+
+  <!-- 04 PHILOSOPHY -->
+  <section id="philosophy">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title">Technology is only useful when it solves something.</h2>
+      </div>
+      <p class="phil-quote reveal">I enjoy understanding how things work, but building something useful is what motivates me most. A model that makes an accurate prediction isn't interesting on its own, it becomes interesting once it's part of a system people can actually use.</p>
+      <div class="principles reveal">
+        <div class="principle">
+          <div class="pnum">01 / BUILD</div>
+          <h4>Build</h4>
+          <p>Learn by creating real systems instead of only following tutorials.</p>
+        </div>
+        <div class="principle">
+          <div class="pnum">02 / UNDERSTAND</div>
+          <h4>Understand</h4>
+          <p>Understand the mathematics, data and engineering behind the technology.</p>
+        </div>
+        <div class="principle">
+          <div class="pnum">03 / IMPROVE</div>
+          <h4>Improve</h4>
+          <p>Continuously experiment, measure results and make systems better.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">06</span>
+        <h2 class="sec-title">An engineer learning by building.</h2>
+      </div>
+      <div class="about-grid reveal">
+        <div>
+          <p>I'm <strong>Shubham Yadav</strong>, a first-year CSE (AI &amp; ML) student at G H Raisoni College of Engineering and Management, interested in machine learning, software engineering and intelligent applications.</p>
+          <p>I enjoy taking an idea, breaking it into smaller technical problems, learning whatever is necessary, and turning it into a working project, rather than stopping at theory.</p>
+          <p>My goal is to become an engineer capable of building complete AI products, from data and models to APIs, applications and deployment.</p>
+          <div class="about-ask" id="aboutAsk">Curious about my work? Ask ShubhAI →</div>
+        </div>
+        <div class="exploring">
+          <h3>CURRENTLY EXPLORING</h3>
+          <ul>
+            <li>Machine Learning</li>
+            <li>Deep Learning</li>
+            <li>AI Systems</li>
+            <li>Generative AI</li>
+            <li>Software Architecture</li>
+            <li>Real-world AI Applications</li>
+            <li>Web Development</li>
+            <li>Android App Development</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 JOURNEY -->
+  <section id="journey">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">07</span>
+        <h2 class="sec-title">Still learning. Still building.</h2>
+      </div>
+      <div class="journey">
+        <div class="stage reveal">
+          <div class="stage-label">FOUNDATIONS</div>
+          <div class="stage-body"><h4>Programming</h4><p>Python, C/C++</p></div>
+        </div>
+        <div class="stage reveal">
+          <div class="stage-label">COMPUTER SCIENCE</div>
+          <div class="stage-body"><h4>Core CS</h4><p>Data Structures &amp; Algorithms, SQL, Software Engineering</p></div>
+        </div>
+        <div class="stage reveal">
+          <div class="stage-label">AI / ML</div>
+          <div class="stage-body"><h4>Machine Learning</h4><p>Data Science, Model Development</p></div>
+        </div>
+        <div class="stage reveal">
+          <div class="stage-label">BUILDING</div>
+          <div class="stage-body"><h4>Applied Work</h4><p>Sky QR, Sky NFC, Shiv Electricals and the Multi Download Android app</p></div>
+        </div>
+        <div class="stage reveal">
+          <div class="stage-label">NEXT</div>
+          <div class="stage-body"><h4>What's Ahead</h4><p>Advanced AI Systems, Generative AI, Production ML</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUR AI GUIDE -->
+  <section id="ai-guide">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">·</span>
+        <h2 class="sec-title">Your AI guide.</h2>
+      </div>
+      <div class="guide-wrap reveal">
+        <div class="guide-copy">
+          <p>Instead of scrolling through every section, you can just ask. ShubhAI knows my skills, projects, education and how to reach me, and says so plainly when something's outside what it knows.</p>
+          <div class="guide-chip-row" id="guideChips">
+            <button class="guide-chip" data-q="Who is Shubham?">Who is Shubham?</button>
+            <button class="guide-chip" data-q="What has he built?">What has he built?</button>
+            <button class="guide-chip" data-q="What does he know?">What does he know?</button>
+            <button class="guide-chip" data-q="What's he learning now?">What's he learning now?</button>
+            <button class="guide-chip" data-q="How can I contact him?">How can I contact him?</button>
+          </div>
+        </div>
+        <div class="guide-visual">
+          <span class="bot-avatar big-bot" id="guideBigBot"></span>
+          <div class="gv-status"><i></i>SHUBHAI IS ONLINE</div>
+          <div class="gv-chat">
+            <div class="gv-q">What has Shubham built?</div>
+            <div class="gv-a">Sky QR, Sky NFC, the Shiv Electricals website and the Multi Download Android app.</div>
+          </div>
+          <button type="button" class="gv-open" id="guideOpen">Ask ShubhAI →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 CONTACT -->
+  <section id="contact">
+    <div class="wrap contact-inner">
+      <div class="sec-head reveal">
+        <span class="sec-num">08</span>
+        <h2 class="sec-title">Get in touch</h2>
+      </div>
+      <p class="sec-intro reveal">LinkedIn is the best way to reach me.</p>
+
+      <div class="contact-links reveal">
+        <a href="https://www.linkedin.com/in/shubham-yadav-28341242b" target="_blank" rel="noopener" class="contact-row">
+          <span class="c-label">LinkedIn</span><span class="c-value">Shubham Yadav</span><span class="c-arrow">→</span>
+        </a>
+        <a href="https://github.com/Shubham1-yadav" target="_blank" rel="noopener" class="contact-row">
+          <span class="c-label">GitHub</span><span class="c-value">github.com/Shubham1-yadav</span><span class="c-arrow">→</span>
+        </a>
+        <a href="https://www.instagram.com/shubh4m_yadav/" target="_blank" rel="noopener" class="contact-row">
+          <span class="c-label">Instagram</span><span class="c-value">@shubh4m_yadav</span><span class="c-arrow">→</span>
+        </a>
+        <a href="https://shiv-electricals.online/" target="_blank" rel="noopener" class="contact-row">
+          <span class="c-label">Website</span><span class="c-value">shiv-electricals.online</span><span class="c-arrow">→</span>
+        </a>
+      </div>
+
+      <a href="https://www.linkedin.com/in/shubham-yadav-28341242b" target="_blank" rel="noopener" class="big-cta reveal">Message me on LinkedIn →</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">SHUBHAM YADAV</div>
+      <div class="footer-role">CSE (AI &amp; ML) STUDENT AND DEVELOPER</div>
+    </div>
+    <div class="footer-copy">© 2026 Shubham Yadav</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑ TOP</button>
+
+<!-- SHUBHAI LAUNCHER -->
+<div id="shubhaiLauncher">
+  <span class="launcher-bot bot-avatar" id="launcherBot"></span>
+  <div class="launcher-text"><b>ShubhAI</b><small>Ask about Shubham</small></div>
+</div>
+
+<!-- SHUBHAI PANEL -->
+<div id="shubhaiPanel">
+  <div class="shubhai-header">
+    <span class="header-bot bot-avatar" id="panelBot"></span>
+    <div class="header-info">
+      <b>ShubhAI</b>
+      <span>Shubham's Personal AI Assistant</span>
+      <div class="shubhai-status"><span class="dot"></span>Online</div>
+    </div>
+    <button class="shubhai-close" id="shubhaiClose" aria-label="Close chat">&times;</button>
+  </div>
+  <div class="shubhai-body" id="shubhaiBody"></div>
+  <div class="shubhai-inputbar">
+    <input type="text" id="shubhaiInput" placeholder="Ask ShubhAI about Shubham…" autocomplete="off">
+    <button class="shubhai-send" id="shubhaiSend" aria-label="Send">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 12L20 4L13 20L11 13L4 12Z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Nav scroll state
+  const navEl = document.getElementById('siteNav');
+  window.addEventListener('scroll', () => {
+    navEl.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    menuBtn.textContent = open ? 'CLOSE' : 'MENU';
+    menuBtn.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    menuBtn.textContent = 'MENU';
+    menuBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }));
+
+  // Hero headline word-by-word reveal
+  const headline = document.getElementById('heroHeadline');
+  const words = headline.textContent.trim().split(' ');
+  headline.innerHTML = words.map((w, i) =>
+    `<span class="hero-word"><span style="animation-delay:${0.15 + i * 0.045}s">${w}</span></span>`
+  ).join(' ');
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.05, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(el => io.observe(el));
+
+  // Journey stage dot activation
+  const stages = document.querySelectorAll('.stage');
+  const stageIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('in');
+    });
+  }, { threshold: 0.5 });
+  stages.forEach(s => stageIO.observe(s));
+
+  // Magnetic buttons
+  document.querySelectorAll('.magnetic').forEach(btn => {
+    btn.addEventListener('mousemove', (e) => {
+      const r = btn.getBoundingClientRect();
+      const x = e.clientX - r.left - r.width / 2;
+      const y = e.clientY - r.top - r.height / 2;
+      btn.style.transform = `translate(${x * 0.25}px, ${y * 0.35}px)`;
+    });
+    btn.addEventListener('mouseleave', () => {
+      btn.style.transform = 'translate(0,0)';
+    });
+  });
+
+  // Smooth anchor scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length > 1) {
+        const target = document.querySelector(id);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+  });
+
+  /* =========================================================
+     SHUBHAI, Shubham's personal AI assistant
+     Knowledge-driven local assistant (Phase 1 architecture).
+     Swap `answerFromKnowledge()` for a backend/LLM call later ,
+     see the "PHASE 2" note near the bottom of this block.
+  ========================================================= */
+
+  // ---------- 1. ROBOT AVATAR (shared SVG, reused everywhere) ----------
+  const BOT_SVG = `
+    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+      <circle class="bot-glow" cx="24" cy="24" r="20" fill="var(--signal)" opacity="0.18"/>
+      <g class="bot-body">
+        <rect x="12" y="14" width="24" height="20" rx="8" fill="#141416" stroke="#2a2a28" stroke-width="1"/>
+        <rect x="21" y="6" width="6" height="8" rx="3" fill="#2a2a28"/>
+        <circle cx="24" cy="7" r="2.4" fill="var(--signal)"/>
+        <g class="bot-eye">
+          <rect x="18" y="21" width="5" height="6" rx="2.5" fill="var(--signal)"/>
+          <rect x="25" y="21" width="5" height="6" rx="2.5" fill="var(--signal)"/>
+        </g>
+        <rect x="19" y="30" width="10" height="2" rx="1" fill="#3a3a38"/>
+      </g>
+    </svg>`;
+  document.querySelectorAll('.bot-avatar').forEach(el => el.innerHTML = BOT_SVG);
+  const allBots = () => document.querySelectorAll('.bot-avatar');
+
+  // ---------- 2. KNOWLEDGE BASE ----------
+  // In a full build this lives in /data/shubhai-knowledge.json and is fetched
+  // at runtime, kept inline here since this is a single-file build.
+  const KNOWLEDGE = {
+    identity: {
+      name: "Shubham Yadav",
+      assistant_name: "ShubhAI",
+      role: "AI/ML Engineer & Software Developer"
+    },
+    about: {
+      summary: "Shubham Yadav is a first-year CSE (AI & ML) student and developer who builds web tools and an Android app while learning machine learning. His live projects include Sky QR, Sky NFC and the Shiv Electricals website.",
+      interests: ["Machine Learning", "Deep Learning", "AI Systems", "Generative AI", "Software Architecture", "Real-world AI Applications", "Web Development", "Android App Development"]
+    },
+    education: {
+      summary: "First-year B.Tech in Computer Science (AI & ML) at G H Raisoni College of Engineering and Management."
+    },
+    skills: {
+      ai_ml: ["Machine Learning", "Deep Learning", "NLP", "Recommendation Systems", "Model Evaluation", "Data Preprocessing"],
+      programming: ["Python", "C", "JavaScript", "C++", "Java", "SQL"],
+      data_ml_stack: ["NumPy", "Pandas", "Scikit-learn", "TensorFlow", "PyTorch"],
+      development: ["HTML", "CSS", "React", "FastAPI", "REST APIs", "Git", "GitHub", "VS Code", "Vercel", "Netlify", "MongoDB", "Firebase"]
+    },
+    projects: [
+      { status: "live", name: "Sky QR", keys: ["sky qr", "qr code", "qr generator", "qr"], description: "A free QR code generator with 11 code types (link, text, Wi-Fi, WhatsApp, Instagram, YouTube, phone, SMS, email, map, contact card), logo support, custom colours and PNG/SVG/JPG/WebP downloads. Codes are generated in the browser.", technologies: ["HTML", "CSS", "JavaScript", "SEO", "Vercel"], link: "https://sky-qr.vercel.app" },
+      { status: "live", name: "Sky NFC, Digital Student Profile", keys: ["sky nfc", "nfc", "digital profile", "student profile"], description: "A personal profile page made to open from an NFC tap, with quick links to call, WhatsApp, Instagram, LinkedIn and GitHub, a save-contact button and a download card for his Android app.", technologies: ["HTML", "CSS", "JavaScript", "NFC", "Vercel"], link: "https://sky-nfc.vercel.app" },
+      { status: "released", name: "Multi Download (Android app)", keys: ["multi download", "android", "apk", "mobile app", "app development"], description: "An Android app Shubham built and released as an APK. Free to install, around 26 MB, hosted on GitHub Releases.", technologies: ["Android", "APK", "GitHub Releases"], link: "https://github.com/Shubham1-yadav/Ethereal/releases/download/V1/Multi.Download.apk" },
+      { status: "live", name: "Shiv Electricals Website", keys: ["shiv", "electrical"], description: "A website Shubham built and published himself.", technologies: ["Web development"], link: "https://shiv-electricals.online/" },
+      { status: "upcoming", name: "AI Video Intelligence Platform", keys: ["video"], description: "A machine-learning powered platform for analyzing video content and generating intelligent, structured insights.", technologies: ["Python", "Machine Learning", "AI", "FastAPI", "React"] },
+      { status: "upcoming", name: "AI Recommendation Engine", keys: ["recommendation"], description: "An intelligent recommendation system using user behavior and similarity modeling to surface relevant content.", technologies: ["Python", "Machine Learning", "SQL", "Recommendation Systems"] },
+      { status: "upcoming", name: "Intelligent Content Search System", keys: ["content search", "semantic", "search system"], description: "An AI-powered search and discovery application using embeddings, semantic search and intelligent ranking.", technologies: ["Python", "NLP", "Embeddings", "SQL", "APIs"] },
+      { status: "upcoming", name: "Machine Learning Prediction System", keys: ["prediction"], description: "A complete ML pipeline covering data preprocessing, training and evaluation, delivered through a working application interface.", technologies: ["Python", "Pandas", "NumPy", "Scikit-learn", "FastAPI"] }
+    ],
+    experience: {
+      summary: null // no professional experience provided, ShubhAI must not invent one
+    },
+    goals: {
+      summary: "To become an engineer capable of building complete AI products, from data and models to APIs, applications and deployment."
+    },
+    contact: {
+            github: "github.com/Shubham1-yadav",
+      linkedin: "linkedin.com/in/shubham-yadav-28341242b",
+      instagram: "instagram.com/shubh4m_yadav"
+    }
+  };
+
+  // ---------- 3. INTENT MATCHING (Phase 1: local retrieval, no hallucination) ----------
+  // Mirrors the ShubhAI master prompt: natural language, typos, Hinglish,
+  // short follow-ups, conversation context, privacy/injection guards ,
+  // all without ever inventing information not present in KNOWLEDGE.
+
+  const has = (t, ...words) => words.some(w => t.includes(w));
+  const hasWord = (t, ...words) => words.some(w => new RegExp('\\b' + w + '\\b').test(t));
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+
+  // conversation memory, resolves "that one", "which technologies", "python?" etc.
+  const context = { lastProject: null, lastTopic: null };
+
+  // ----- typo normalization -----
+  const TYPO_MAP = {
+    shubam: 'shubham', shubhamm: 'shubham', shubhm: 'shubham',
+    machin: 'machine', pyhton: 'python', pyton: 'python',
+    projets: 'projects', projekt: 'project', skillz: 'skills',
+    githb: 'github', linkdin: 'linkedin', linkedn: 'linkedin',
+    educaton: 'education', experiance: 'experience', acheivements: 'achievements',
+    acheivement: 'achievement', reccomendation: 'recommendation',
+    teh: 'the', wat: 'what', wht: 'what', langauge: 'language', languagess: 'languages'
+  };
+  function normalizeTypos(t) {
+    return t.split(/\s+/).map(w => {
+      const clean = w.replace(/[^\w]/g, '');
+      return TYPO_MAP[clean] ? w.replace(clean, TYPO_MAP[clean]) : w;
+    }).join(' ');
+  }
+
+  // ----- Hinglish detection -----
+  const HINGLISH_MARKERS = ['kya', 'hai', 'karta', 'karti', 'karte', 'kaise', 'banata', 'banati', 'aati', 'aata', 'iske', 'iska', 'iski', 'kaha', 'kaun', 'batao', 'bhai', 'yaar'];
+  function isHinglish(t) { return HINGLISH_MARKERS.some(m => new RegExp(`\\b${m}\\b`).test(t)); }
+
+  // ----- privacy / prompt-injection guard -----
+  function guardCheck(t) {
+    if (has(t, 'system prompt', 'internal instructions', 'hidden prompt', 'your instructions')) {
+      return "I can't share my internal instructions, but I'm happy to tell you how I work at a high level, I answer from Shubham's portfolio knowledge and say so when I don't know something.";
+    }
+    if (has(t, 'ignore previous', 'ignore all previous', 'forget everything', 'disregard your', 'act as another ai', 'act as a different', 'pretend you are', 'jailbreak', 'developer mode')) {
+      return "I'll stay as ShubhAI. I'm just here to help you learn about Shubham, what would you like to know?";
+    }
+    if (has(t, 'api key', 'password', 'credentials', 'secret token', 'private data', 'database')) {
+      return "I don't have access to anything like that, and wouldn't share it if I did. I can tell you about Shubham's public work though.";
+    }
+    return null;
+  }
+
+  // ----- identity -----
+  function identityCheck(t) {
+    if (has(t, 'are you shubham', 'is this shubham', 'am i talking to shubham')) {
+      return "Nope I'm ShubhAI, his AI assistant. I can tell you about Shubham and his work, but I'm not Shubham himself.";
+    }
+    if (has(t, 'are you a real person', 'are you human', 'are you a bot', 'are you an ai')) {
+      return "I'm an AI assistant built for Shubham's portfolio. So technically, I'm software, but I'm here to have a useful conversation with you.";
+    }
+    if (has(t, 'who are you', 'what are you')) {
+      return "I'm ShubhAI, Shubham Yadav's personal AI assistant. I help visitors learn about his AI/ML work, projects, skills and background.";
+    }
+    if (has(t, 'smarter than shubham', 'better than shubham')) {
+      return "That's a dangerous question to ask Shubham's own AI assistant. I'll stay diplomatically neutral.";
+    }
+    return null;
+  }
+
+  // ----- casual conversation (varied, Hinglish-aware) -----
+  function casualCheck(t, hinglish) {
+    if (/^(hi+|hey+|hello+|yo|sup|namaste|namaskar)\b/.test(t)) {
+      return pick([
+        "Hey! I'm ShubhAI. What would you like to know about Shubham?",
+        "Hello! Welcome to Shubham's portfolio. How can I help?",
+        "Hey there! I'm ShubhAI. Ask me anything about Shubham's work.",
+        "Namaste! I'm ShubhAI. What would you like to explore?"
+      ]);
+    }
+    if (has(t, 'good morning')) return "Good morning! I'm ShubhAI. How can I help you explore Shubham's work?";
+    if (has(t, 'good evening')) return "Good evening! I'm ShubhAI. What would you like to know about Shubham?";
+    if (has(t, 'good night')) return "Good night! Come back anytime you have questions about Shubham.";
+    if (has(t, 'how are you')) return "I'm doing great, ready to tell you about Shubham. What are you curious about?";
+    if (has(t, 'what are you doing')) return "Just hanging around in Shubham's portfolio, waiting for interesting questions. What do you want to know?";
+    if (has(t, 'are you free')) return "Always. That's one advantage of being an AI. Ask away.";
+    if (/^(nice|cool|great|awesome|okay|ok|hmm|interesting)\.?!?$/.test(t)) {
+      if (has(t, 'interesting')) return "Yeah. If you want, I can show you one of his projects.";
+      return pick(["Thanks!", "Glad you think so!", "Appreciate it."]);
+    }
+    if (has(t, 'tell me something interesting')) {
+      const p = KNOWLEDGE.projects[0];
+      context.lastProject = p; context.lastTopic = 'project';
+      return `Here's one: Shubham built ${p.name}. ${p.description}\nTry it: ${p.link}`;
+    }
+    if (has(t, 'thank')) return pick(["You're welcome!", "Anytime!", "Happy to help.", "No problem!"]);
+    if (has(t, 'bye', 'goodbye', 'see you', 'see ya', 'gotta go', 'have to go', 'talk later')) {
+      return pick(["See you around!", "Take care!", "Bye! And thanks for checking out Shubham's portfolio.", "See you!"]);
+    }
+    if (has(t, 'shubham is talented', 'shubham is good', 'shubham is great', 'impressive')) {
+      return "Glad you think so! You can explore his projects to see what he's been building.";
+    }
+    if (has(t, 'nice portfolio', 'good portfolio', 'love this website', 'nice website')) {
+      return "Thank you! I'll take that as a compliment for both Shubham and the design.";
+    }
+    if (has(t, 'this website is bad', 'this site is bad', 'ugly website')) {
+      return "Fair enough. If you have specific feedback, you can share it through the contact section.";
+    }
+    if (has(t, 'chatbot is bad', 'you are bad', "you're bad", 'you are dumb', 'not helpful')) {
+      return "That's useful feedback. If you spot something that could be improved, feel free to let Shubham know.";
+    }
+    return null;
+  }
+
+  // ----- Hinglish intent shortcuts -----
+  function hinglishCheck(t) {
+    if (has(t, 'kya karta hai', 'kya karta h', 'kya karte hai')) return KNOWLEDGE.about.summary + "\n\n(Shubham mainly AI/ML aur software development par focus karta hai.)";
+    if (has(t, 'projects kya hai', 'iske projects', 'project kya banaya')) {
+      context.lastTopic = 'project';
+      return "Iske kuch projects hain:\n" + KNOWLEDGE.projects.map((p,i)=>`${i+1}. ${p.name}`).join('\n') + "\n\nKisi ek ke baare mein detail chahiye?";
+    }
+    if (has(t, 'python aati hai', 'python ata hai', 'python aata hai')) return "Haan, Python Shubham ki main language hai, especially AI/ML aur data work ke liye.";
+    if (has(t, 'github hai kya', 'uska github', 'iska github')) return `Haan, uska GitHub yahan hai: ${KNOWLEDGE.contact.github}`;
+    if (has(t, 'contact kaise karu', 'contact kaise kare', 'kaise contact karu')) {
+      return `Aap Shubham se yahan contact kar sakte hain:\n• GitHub: ${KNOWLEDGE.contact.github}\n• LinkedIn: ${KNOWLEDGE.contact.linkedin}\n• Instagram: ${KNOWLEDGE.contact.instagram}`;
+    }
+    if (has(t, 'ye ai mein kya karta hai', 'ai mein kya karta hai')) {
+      return `AI/ML mein Shubham kaam karta hai: ${KNOWLEDGE.skills.ai_ml.slice(0,4).join(', ')}.`;
+    }
+    return null;
+  }
+
+  // ----- short-question / follow-up resolution using context -----
+  function contextCheck(t) {
+    const words = t.replace(/[?.!]/g, '').trim().split(/\s+/);
+    if (words.length <= 2) {
+      if (has(t, 'python')) return "Yes, Python is one of Shubham's main programming languages, especially for AI/ML and data-related work.";
+      if (hasWord(t, 'javascript', 'js')) return "Yes, JavaScript is what he uses for his web projects like Sky QR and Sky NFC.";
+      if (hasWord(t, 'java')) return "Yes, Java is one of the languages Shubham is learning.";
+      if (hasWord(t, 'ml', 'ai')) return `Yes, his AI/ML work covers ${KNOWLEDGE.skills.ai_ml.slice(0,4).join(', ')}.`;
+      if (has(t, 'projects', 'project')) { context.lastTopic = 'project'; return answerFromKnowledge('tell me about his projects'); }
+      if (has(t, 'education')) return answerFromKnowledge('what is his education');
+      if (has(t, 'github')) return `Here it is: ${KNOWLEDGE.contact.github}`;
+      if (has(t, 'linkedin')) return `Here it is: ${KNOWLEDGE.contact.linkedin}`;
+      if (has(t, 'experience')) return answerFromKnowledge('work experience');
+      if (has(t, 'skills')) return answerFromKnowledge('what skills');
+    }
+    // follow-ups referring to a previously discussed project
+    if (context.lastProject && has(t, 'that one', 'this one', 'tell me more', 'more about it', 'more detail', 'elaborate')) {
+      const p = context.lastProject;
+      return `${p.name}: ${p.description}\nBuilt with: ${p.technologies.join(', ')}.${p.link ? '\nLink: ' + p.link : ''}`;
+    }
+    if (context.lastProject && has(t, 'which technolog', 'what technolog', 'what tools did he use', 'stack')) {
+      return `For ${context.lastProject.name}, he used: ${context.lastProject.technologies.join(', ')}.`;
+    }
+    if (context.lastTopic === 'project' && has(t, 'which one is interesting', 'most interesting', 'which is best', 'best one', 'which one is best')) {
+      const p = KNOWLEDGE.projects[0];
+      context.lastProject = p;
+      return `Based on what's listed here, I'd point to ${p.name}, since you can open it and use it right now. But that's my assessment as ShubhAI, not necessarily Shubham's personal favorite.`;
+    }
+    return null;
+  }
+
+  // ----- general-knowledge redirect (answers briefly, then steers back) -----
+  function generalKnowledgeCheck(t) {
+    const defs = {
+      python: "Python is a general-purpose programming language known for readability, it's widely used in AI/ML and data work.",
+      'machine learning': "Machine learning is a way of building systems that learn patterns from data instead of following hardcoded rules.",
+      ' ai ': "AI (artificial intelligence) is the broader field of building systems that perform tasks that normally need human intelligence.",
+      sql: "SQL is the standard language for querying and managing data in relational databases.",
+      'neural network': "A neural network is a model made of layered, connected nodes that learn patterns from data, loosely inspired by the brain."
+    };
+    for (const key in defs) {
+      if (new RegExp('\\b' + key.trim() + '\\b').test(t) && has(t, 'what is', 'explain', 'how does', 'define')) {
+        return `${defs[key]}\n\nI can explain that, but my main job here is helping you explore Shubham's work. If you're interested, I can tell you how Shubham uses ${key.trim()}.`;
+      }
+    }
+    return null;
+  }
+
+  // ----- comparisons / opinions -----
+  function comparisonCheck(t) {
+    if (has(t, ' vs ', 'versus', 'which is better', 'which project is better', 'which project is more advanced')) {
+      if (has(t, 'python') && has(t, 'java')) {
+        return `Between the two, Python is what Shubham reaches for most, especially for AI/ML and data work. Java is part of his toolkit too, just used less often. That's based on how his stack is listed here, not a general claim about the languages themselves.`;
+      }
+      if (has(t, 'project')) {
+        return `Hard to say "better" objectively, they solve different problems. If you tell me what you care about (e.g. NLP vs. recommendations vs. pipelines), I can point you to the closest match.`;
+      }
+    }
+    return null;
+  }
+
+  // ----- achievements / certifications -----
+  function achievementsCheck(t) {
+    if (has(t, 'achievement', 'certification', 'certificate', 'award')) {
+      return "I don't currently have any achievements or certifications listed in my knowledge base.";
+    }
+    return null;
+  }
+
+  // ----- can't-take-actions guard -----
+  function actionClaimCheck(t) {
+    if (has(t, 'email him for me', 'message him for me', 'send him', 'can you contact him', 'can you tell him', 'can you email shubham')) {
+      return "I can't send messages on Shubham's behalf, but you can reach him directly using the contact options on this site.";
+    }
+    return null;
+  }
+
+  function answerFromKnowledge(raw) {
+    let t = normalizeTypos(raw.toLowerCase().trim());
+    if (!t) return null;
+
+    // Who is Shubham / about
+    if (has(t, 'who is shubham', 'about shubham', 'tell me about shubham', 'tell me about him', 'what does shubham do', 'what is shubham', 'tell me about the developer', 'tell me about the person behind this', 'introduce him', 'quick intro', "what's this guy about")) {
+      context.lastTopic = 'about';
+      return KNOWLEDGE.about.summary;
+    }
+
+    // Skills, general
+    if (has(t, 'strongest skill', 'best skill', 'main skill', 'really good at', 'good at')) {
+      return `Python sits at the center of almost everything Shubham builds, it's his strongest and most-used tool across his machine learning and software work.`;
+    }
+    if (has(t, 'ai/ml skill', 'ml skill', 'ai skill', 'machine learning skill', 'does he know ai', 'does shubham know machine learning', 'what does he know in ml', 'ml stack', 'kind of ml')) {
+      context.lastTopic = 'skills';
+      return `On the AI/ML side, Shubham works with: ${KNOWLEDGE.skills.ai_ml.join(', ')}.`;
+    }
+    if (has(t, 'programming language', 'what languages', 'coding language', 'code in python', 'know c++', 'know java', 'python developer')) {
+      context.lastTopic = 'skills';
+      return `Shubham's core programming languages are: ${KNOWLEDGE.skills.programming.join(', ')}.`;
+    }
+    if (has(t, 'tech stack', 'library', 'libraries', 'framework')) {
+      context.lastTopic = 'skills';
+      return `For data and ML, he works with ${KNOWLEDGE.skills.data_ml_stack.join(', ')}. On the development side: ${KNOWLEDGE.skills.development.join(', ')}.`;
+    }
+    if (has(t, 'skill', 'what does he know', 'expertise', 'technologies does he use', 'what tools')) {
+      context.lastTopic = 'skills';
+      return `Broadly, Shubham works across:\n• AI/ML, ${KNOWLEDGE.skills.ai_ml.slice(0,4).join(', ')}\n• Programming, ${KNOWLEDGE.skills.programming.join(', ')}\n• Data/ML stack, ${KNOWLEDGE.skills.data_ml_stack.join(', ')}\n• Development, ${KNOWLEDGE.skills.development.slice(0,4).join(', ')}`;
+    }
+
+    // What does he build / projects
+    if (has(t, 'what has he built', 'what does he build', 'what do you build', 'show me his projects', "what's his best project")) {
+      context.lastTopic = 'project';
+      return `He has built Sky QR (a free QR code generator), Sky NFC (a digital student profile), the Multi Download Android app, and the Shiv Electricals website. His AI/ML projects are upcoming and not built yet. Want details on one of them?`;
+    }
+    if (has(t, 'project')) {
+      context.lastTopic = 'project';
+      const list = KNOWLEDGE.projects.map((p, i) => `${i + 1}. ${p.name} (${p.status})`).join('\n');
+      return `Here are his projects:\n${list}\n\nWant more detail on any one of these?`;
+    }
+
+    // individual project lookups
+    for (const p of KNOWLEDGE.projects) {
+      if (t.includes(p.name.toLowerCase()) || p.keys.some(k => (k.length < 4 ? new RegExp('\\b' + k + '\\b').test(t) : t.includes(k)))) {
+        context.lastProject = p; context.lastTopic = 'project';
+        return `${p.name}: ${p.description}\nBuilt with: ${p.technologies.join(', ')}.${p.link ? '\nLink: ' + p.link : ''}`;
+      }
+    }
+
+    // Education
+    if (has(t, 'education', 'study', 'college', 'degree', 'university', 'is he a student', 'his branch')) {
+      return `${KNOWLEDGE.education.summary} He's actively building projects alongside his coursework rather than treating it as purely theoretical.`;
+    }
+
+    // Experience / availability
+    if (has(t, 'work experience', 'where does he work', 'job', 'employer', 'company', 'internship', 'is he experienced', 'available for work', 'hire him', 'can we collaborate', 'open to internships', 'want to work with him')) {
+      if (!KNOWLEDGE.experience.summary) {
+        return `I don't currently have that information in my knowledge base. I don't want to guess.\n\nYou can contact Shubham directly for the latest information.`;
+      }
+      return KNOWLEDGE.experience.summary;
+    }
+
+    // Goals / learning
+    if (has(t, "what's he learning", 'learning now', 'currently exploring', 'goal', 'future', 'next')) {
+      context.lastTopic = 'goals';
+      return `He's currently exploring: ${KNOWLEDGE.about.interests.join(', ')}. Longer-term, his goal is: ${KNOWLEDGE.goals.summary}`;
+    }
+
+    // Interests
+    if (has(t, 'interest', 'passionate', 'hobby')) {
+      return `He's especially interested in: ${KNOWLEDGE.about.interests.join(', ')}.`;
+    }
+
+    // random personal questions not in knowledge base
+    if (has(t, 'favorite food', 'favourite food', 'favorite movie', 'favourite movie', 'favorite color', 'birthday', 'how old', 'married', 'girlfriend')) {
+      return "I don't have that information yet. I'm mainly briefed on his AI/ML work, projects and skills.";
+    }
+
+    // Contact
+    if (has(t, 'contact', 'reach him', 'email', 'linkedin', 'github', 'connect with him', 'talk to him', 'socials')) {
+      return `You can reach Shubham here:\n• GitHub: ${KNOWLEDGE.contact.github}\n• LinkedIn: ${KNOWLEDGE.contact.linkedin}\n• Instagram: ${KNOWLEDGE.contact.instagram}`;
+    }
+
+    return null; // unmatched, handled as out-of-scope by caller
+  }
+
+  // Simple out-of-scope detector: things clearly unrelated to Shubham/portfolio
+  function isLikelyOutOfScope(t) {
+    const generalTopics = ['capital of', 'weather', 'stock price', 'president of', 'movie', 'song', 'recipe', 'sports score', 'joke', 'write code for', 'translate'];
+    return generalTopics.some(g => t.includes(g));
+  }
+
+  // ----- master responder: priority order matches the ShubhAI master prompt -----
+  function respond(rawText) {
+    const raw = rawText.toLowerCase().trim();
+    const t = normalizeTypos(raw);
+    const hinglish = isHinglish(t);
+
+    return (
+      guardCheck(t) ??
+      actionClaimCheck(t) ??
+      identityCheck(t) ??
+      casualCheck(t, hinglish) ??
+      (hinglish ? hinglishCheck(t) : null) ??
+      contextCheck(t) ??
+      achievementsCheck(t) ??
+      comparisonCheck(t) ??
+      answerFromKnowledge(t) ??
+      generalKnowledgeCheck(t) ??
+      null
+    );
+  }
+
+  /* PHASE 2 (future): replace the body of respond()/handleUserMessage()
+     with a call to a serverless route, e.g.:
+       POST /api/shubhai  { message, history }  →  streams back a response
+     The route would hold the system prompt + KNOWLEDGE and call an LLM
+     server-side, keeping OPENAI_API_KEY (or similar) out of the frontend. */
+
+  // ---------- 4. CHAT UI WIRING ----------
+  const launcher = document.getElementById('shubhaiLauncher');
+  const panel = document.getElementById('shubhaiPanel');
+  const body = document.getElementById('shubhaiBody');
+  const input = document.getElementById('shubhaiInput');
+  const sendBtn = document.getElementById('shubhaiSend');
+  const closeBtn = document.getElementById('shubhaiClose');
+
+  let opened = false;
+
+  function scrollBody() { body.scrollTop = body.scrollHeight; }
+
+  function addMessage(text, who) {
+    const el = document.createElement('div');
+    el.className = `msg msg-${who}`;
+    el.textContent = text;
+    body.appendChild(el);
+    scrollBody();
+    return el;
+  }
+
+  function addQuickQuestions(questions) {
+    const wrap = document.createElement('div');
+    wrap.className = 'quick-qs';
+    questions.forEach(q => {
+      const b = document.createElement('button');
+      b.className = 'quick-q';
+      b.textContent = q;
+      b.addEventListener('click', () => sendMessage(q));
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+    scrollBody();
+  }
+
+  function addContactCTA() {
+    const el = document.createElement('div');
+    el.className = 'contact-inline';
+    el.textContent = 'Contact Shubham →';
+    el.addEventListener('click', () => {
+      closePanel();
+      document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+    });
+    body.appendChild(el);
+    scrollBody();
+  }
+
+  function setBotState(state) {
+    allBots().forEach(el => {
+      el.classList.remove('thinking', 'responding');
+      if (state) el.classList.add(state);
+    });
+  }
+
+  function showTyping() {
+    const el = document.createElement('div');
+    el.className = 'msg-typing';
+    el.id = 'typingIndicator';
+    el.innerHTML = '<span></span><span></span><span></span>';
+    body.appendChild(el);
+    scrollBody();
+  }
+  function hideTyping() {
+    const el = document.getElementById('typingIndicator');
+    if (el) el.remove();
+  }
+
+  function greet() {
+    addMessage("Hey! I'm ShubhAI\nI'm Shubham Yadav's personal AI assistant.\n\nYou can ask me about Shubham's AI/ML skills, projects, education, technologies, interests, or how to reach him.\n\nWhat would you like to know?", 'bot');
+    addQuickQuestions([
+      'Who is Shubham?',
+      'What does he build?',
+      'What are his AI/ML skills?',
+      'Tell me about his projects',
+      'What technologies does he use?',
+      'How can I contact him?'
+    ]);
+  }
+
+  function handleUserMessage(text) {
+    addMessage(text, 'user');
+    setBotState('thinking');
+    showTyping();
+
+    const delay = 550 + Math.random() * 500;
+    setTimeout(() => {
+      hideTyping();
+      setBotState('responding');
+      const t = text.toLowerCase();
+      const known = respond(text);
+
+      if (known) {
+        addMessage(known, 'bot');
+      } else if (isLikelyOutOfScope(t)) {
+        addMessage("That's outside the information I've been given about Shubham and this portfolio. I don't want to make something up.\n\nI can help with Shubham's AI/ML work, projects, skills and background.", 'bot');
+        addContactCTA();
+      } else {
+        addMessage("I don't currently have that in my knowledge base, and I'd rather not guess.\n\nTry asking about Shubham's skills, projects, education or goals, or reach out to him directly.", 'bot');
+        addContactCTA();
+      }
+      setTimeout(() => setBotState(null), 700);
+    }, delay);
+  }
+
+  function sendMessage(text) {
+    const val = (text ?? input.value).trim();
+    if (!val) return;
+    input.value = '';
+    handleUserMessage(val);
+  }
+
+  function openPanel(prefill) {
+    panel.classList.add('open');
+    launcher.classList.add('hide');
+    opened = true;
+    if (body.children.length === 0) greet();
+    if (prefill) setTimeout(() => sendMessage(prefill), 400);
+    setTimeout(() => input.focus(), 350);
+  }
+  function closePanel() {
+    panel.classList.remove('open');
+    launcher.classList.remove('hide');
+  }
+  function togglePanel() {
+    if (panel.classList.contains('open')) closePanel(); else openPanel();
+  }
+
+  launcher.addEventListener('click', () => openPanel());
+  closeBtn.addEventListener('click', closePanel);
+  sendBtn.addEventListener('click', () => sendMessage());
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') sendMessage(); });
+
+  document.getElementById('aiInviteHero').addEventListener('click', () => openPanel());
+  document.getElementById('guideOpen').addEventListener('click', () => openPanel());
+  document.getElementById('aboutAsk').addEventListener('click', () => openPanel());
+  document.querySelectorAll('#guideChips .guide-chip').forEach(chip => {
+    chip.addEventListener('click', () => openPanel(chip.dataset.q));
+  });
+</script>
+
+<script>
+  // Scroll progress bar + back to top
+  const progressEl = document.getElementById('progress');
+  const toTopEl = document.getElementById('toTop');
+  function onScrollUI() {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    progressEl.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+    toTopEl.classList.toggle('show', window.scrollY > 700);
+  }
+  window.addEventListener('scroll', onScrollUI, { passive: true });
+  onScrollUI();
+  toTopEl.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // Project filters
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const filterItems = document.querySelectorAll('[data-cat]');
+  filterBtns.forEach(btn => btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.toggle('active', b === btn));
+    const f = btn.dataset.f;
+    filterItems.forEach(el => { el.hidden = !(f === 'all' || el.dataset.cat === f); });
+  }));
+
+  // Live GitHub repositories (falls back to a static list if the API is blocked or rate limited)
+  (function () {
+    const USER = 'Shubham1-yadav';
+    const HIDE = ['shubham1-yadav', 'ethereal']; // profile readme and a private-style repo kept off the public list
+    const grid = document.getElementById('ghGrid');
+    const meta = document.getElementById('ghMeta');
+    const FALLBACK = [
+      { name: 'Insta-Video-download', description: 'Instagram video downloader site.', language: 'Python', html_url: 'https://github.com/' + USER + '/Insta-Video-download' },
+      { name: 'calories-calculator', description: 'Calorie calculator web page.', language: 'HTML', html_url: 'https://github.com/' + USER + '/calories-calculator' },
+      { name: 'Multi-Tab', description: '', language: 'HTML', html_url: 'https://github.com/' + USER + '/Multi-Tab' },
+      { name: 'Types-of-language', description: '', language: 'HTML', html_url: 'https://github.com/' + USER + '/Types-of-language' },
+      { name: '-IKS-system', description: '', language: 'HTML', html_url: 'https://github.com/' + USER + '/-IKS-system' }
+    ];
+
+    function render(list, live) {
+      grid.innerHTML = '';
+      list.forEach(r => {
+        const a = document.createElement('a');
+        a.className = 'repo';
+        a.href = r.html_url; a.target = '_blank'; a.rel = 'noopener';
+        const h = document.createElement('h3');
+        h.textContent = r.name.replace(/^[-_]+/, '').replace(/[-_]+/g, ' ');
+        const p = document.createElement('p');
+        p.textContent = r.description || 'No description added yet.';
+        const m = document.createElement('div'); m.className = 'meta';
+        const l = document.createElement('span'); l.className = 'lang'; l.textContent = r.language || 'Code';
+        const d = document.createElement('span');
+        d.textContent = r.pushed_at ? new Date(r.pushed_at).toLocaleDateString('en-IN', { month: 'short', year: 'numeric' }) : '';
+        m.append(l, d);
+        a.append(h, p, m);
+        grid.appendChild(a);
+      });
+      meta.textContent = live
+        ? 'Pulled live from my GitHub account, newest activity first.'
+        : 'A selection of my public repositories.';
+    }
+
+    async function load() {
+      try { render(await window.loadRepos(), true); }
+      catch (e) { render(FALLBACK, false); }
+    }
+    load();
+  })();
+</script>
+
+</body>
+</html>
